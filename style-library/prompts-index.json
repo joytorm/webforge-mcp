@@ -1,0 +1,702 @@
+[
+  {
+    "id": "S01",
+    "name_zh": "科技極簡",
+    "name_en": "Tech Minimal",
+    "file_path": "prompts/S01.md",
+    "prompt_length": 4575
+  },
+  {
+    "id": "S02",
+    "name_zh": "極簡黑白",
+    "name_en": "Minimalist Monochrome",
+    "file_path": "prompts/S02.md",
+    "prompt_length": 4246
+  },
+  {
+    "id": "S03",
+    "name_zh": "蒙德里安",
+    "name_en": "Mondrian",
+    "file_path": "prompts/S03.md",
+    "prompt_length": 4113
+  },
+  {
+    "id": "S04",
+    "name_zh": "瑞士通訊",
+    "name_en": "Swiss",
+    "file_path": "prompts/S04.md",
+    "prompt_length": 4077
+  },
+  {
+    "id": "S05",
+    "name_zh": "粗獷主義",
+    "name_en": "Brutalist",
+    "file_path": "prompts/S05.md",
+    "prompt_length": 4099
+  },
+  {
+    "id": "S06",
+    "name_zh": "賽博龐克",
+    "name_en": "Cyberpunk",
+    "file_path": "prompts/S06.md",
+    "prompt_length": 4188
+  },
+  {
+    "id": "S07",
+    "name_zh": "復古 80s",
+    "name_en": "Synthwave",
+    "file_path": "prompts/S07.md",
+    "prompt_length": 4128
+  },
+  {
+    "id": "S08",
+    "name_zh": "復古印紙",
+    "name_en": "Retro 70s Zine",
+    "file_path": "prompts/S08.md",
+    "prompt_length": 4107
+  },
+  {
+    "id": "S09",
+    "name_zh": "孟菲斯",
+    "name_en": "Memphis",
+    "file_path": "prompts/S09.md",
+    "prompt_length": 4224
+  },
+  {
+    "id": "S10",
+    "name_zh": "奢華編輯",
+    "name_en": "Luxury Editorial",
+    "file_path": "prompts/S10.md",
+    "prompt_length": 4164
+  },
+  {
+    "id": "S11",
+    "name_zh": "日式和風",
+    "name_en": "Japanese Minimal",
+    "file_path": "prompts/S11.md",
+    "prompt_length": 4561
+  },
+  {
+    "id": "S12",
+    "name_zh": "自然有機",
+    "name_en": "Nature Organic",
+    "file_path": "prompts/S12.md",
+    "prompt_length": 4392
+  },
+  {
+    "id": "S13",
+    "name_zh": "材質模擬",
+    "name_en": "Material",
+    "file_path": "prompts/S13.md",
+    "prompt_length": 4264
+  },
+  {
+    "id": "S14",
+    "name_zh": "玻璃擬態",
+    "name_en": "Glassmorphism",
+    "file_path": "prompts/S14.md",
+    "prompt_length": 4294
+  },
+  {
+    "id": "S15",
+    "name_zh": "新擬態",
+    "name_en": "Neumorphism",
+    "file_path": "prompts/S15.md",
+    "prompt_length": 4262
+  },
+  {
+    "id": "S16",
+    "name_zh": "終端駭客",
+    "name_en": "Terminal",
+    "file_path": "prompts/S16.md",
+    "prompt_length": 4216
+  },
+  {
+    "id": "S17",
+    "name_zh": "包浩斯",
+    "name_en": "Bauhaus Modernism",
+    "file_path": "prompts/S17.md",
+    "prompt_length": 4237
+  },
+  {
+    "id": "S18",
+    "name_zh": "復古像素",
+    "name_en": "Retro Pixel UI",
+    "file_path": "prompts/S18.md",
+    "prompt_length": 4182
+  },
+  {
+    "id": "S19",
+    "name_zh": "美學平衡",
+    "name_en": "Aesthetic Harmony",
+    "file_path": "prompts/S19.md",
+    "prompt_length": 4317
+  },
+  {
+    "id": "S20",
+    "name_zh": "極光之境",
+    "name_en": "Aurora Borealis",
+    "file_path": "prompts/S20.md",
+    "prompt_length": 4249
+  },
+  {
+    "id": "S21",
+    "name_zh": "膠泥擬態",
+    "name_en": "Claymorphism",
+    "file_path": "prompts/S21.md",
+    "prompt_length": 4268
+  },
+  {
+    "id": "S22",
+    "name_zh": "暗夜優雅",
+    "name_en": "Dark Mode Elegance",
+    "file_path": "prompts/S22.md",
+    "prompt_length": 4501
+  },
+  {
+    "id": "S23",
+    "name_zh": "色彩網格",
+    "name_en": "Doodle Sketch",
+    "file_path": "prompts/S23.md",
+    "prompt_length": 4268
+  },
+  {
+    "id": "S24",
+    "name_zh": "線條畫藝",
+    "name_en": "Minimalist Line Art",
+    "file_path": "prompts/S24.md",
+    "prompt_length": 4315
+  },
+  {
+    "id": "S25",
+    "name_zh": "紙藝拼貼",
+    "name_en": "Paper Craft",
+    "file_path": "prompts/S25.md",
+    "prompt_length": 4222
+  },
+  {
+    "id": "S26",
+    "name_zh": "現代扁平",
+    "name_en": "Flat 2.0",
+    "file_path": "prompts/S26.md",
+    "prompt_length": 4243
+  },
+  {
+    "id": "S27",
+    "name_zh": "千禧復古",
+    "name_en": "Y2K Aesthetic",
+    "file_path": "prompts/S27.md",
+    "prompt_length": 4231
+  },
+  {
+    "id": "S28",
+    "name_zh": "太陽龐克",
+    "name_en": "Solarpunk",
+    "file_path": "prompts/S28.md",
+    "prompt_length": 4236
+  },
+  {
+    "id": "S29",
+    "name_zh": "裝飾藝術",
+    "name_en": "Art Deco",
+    "file_path": "prompts/S29.md",
+    "prompt_length": 4188
+  },
+  {
+    "id": "S30",
+    "name_zh": "工業風格",
+    "name_en": "Industrial",
+    "file_path": "prompts/S30.md",
+    "prompt_length": 4173
+  },
+  {
+    "id": "S31",
+    "name_zh": "擬真設計",
+    "name_en": "Skeuomorphic",
+    "file_path": "prompts/S31.md",
+    "prompt_length": 4214
+  },
+  {
+    "id": "S32",
+    "name_zh": "懷舊系統",
+    "name_en": "Windows 95",
+    "file_path": "prompts/S32.md",
+    "prompt_length": 4094
+  },
+  {
+    "id": "S33",
+    "name_zh": "液態金屬",
+    "name_en": "Liquid Metal",
+    "file_path": "prompts/S33.md",
+    "prompt_length": 4111
+  },
+  {
+    "id": "S34",
+    "name_zh": "全像投影",
+    "name_en": "Holographic",
+    "file_path": "prompts/S34.md",
+    "prompt_length": 4156
+  },
+  {
+    "id": "S35",
+    "name_zh": "工程藍圖",
+    "name_en": "Blueprint",
+    "file_path": "prompts/S35.md",
+    "prompt_length": 4155
+  },
+  {
+    "id": "S36",
+    "name_zh": "黑板粉筆",
+    "name_en": "Chalkboard",
+    "file_path": "prompts/S36.md",
+    "prompt_length": 4160
+  },
+  {
+    "id": "S37",
+    "name_zh": "報紙排版",
+    "name_en": "Newspaper",
+    "file_path": "prompts/S37.md",
+    "prompt_length": 4167
+  },
+  {
+    "id": "S38",
+    "name_zh": "時尚雜誌",
+    "name_en": "Magazine",
+    "file_path": "prompts/S38.md",
+    "prompt_length": 4118
+  },
+  {
+    "id": "S39",
+    "name_zh": "美漫風格",
+    "name_en": "Comic Book",
+    "file_path": "prompts/S39.md",
+    "prompt_length": 4139
+  },
+  {
+    "id": "S40",
+    "name_zh": "旅行明信片",
+    "name_en": "Postcard",
+    "file_path": "prompts/S40.md",
+    "prompt_length": 4108
+  },
+  {
+    "id": "S41",
+    "name_zh": "拍立得",
+    "name_en": "Polaroid",
+    "file_path": "prompts/S41.md",
+    "prompt_length": 4139
+  },
+  {
+    "id": "S42",
+    "name_zh": "票券票根",
+    "name_en": "Ticket Stub",
+    "file_path": "prompts/S42.md",
+    "prompt_length": 4139
+  },
+  {
+    "id": "S43",
+    "name_zh": "低多邊形",
+    "name_en": "Low Poly",
+    "file_path": "prompts/S43.md",
+    "prompt_length": 4175
+  },
+  {
+    "id": "S44",
+    "name_zh": "等距視角",
+    "name_en": "Isometric",
+    "file_path": "prompts/S44.md",
+    "prompt_length": 4154
+  },
+  {
+    "id": "S45",
+    "name_zh": "體素方塊",
+    "name_en": "Voxel",
+    "file_path": "prompts/S45.md",
+    "prompt_length": 4103
+  },
+  {
+    "id": "S46",
+    "name_zh": "抽象孟菲斯",
+    "name_en": "Abstract Memphis",
+    "file_path": "prompts/S46.md",
+    "prompt_length": 4190
+  },
+  {
+    "id": "S47",
+    "name_zh": "粗蠻 3D",
+    "name_en": "Brutalist 3D",
+    "file_path": "prompts/S47.md",
+    "prompt_length": 4137
+  },
+  {
+    "id": "S48",
+    "name_zh": "流體 3D",
+    "name_en": "Fluid 3D",
+    "file_path": "prompts/S48.md",
+    "prompt_length": 4106
+  },
+  {
+    "id": "S49",
+    "name_zh": "水彩渲染",
+    "name_en": "Watercolor",
+    "file_path": "prompts/S49.md",
+    "prompt_length": 4147
+  },
+  {
+    "id": "S50",
+    "name_zh": "拼貼藝術",
+    "name_en": "Collage",
+    "file_path": "prompts/S50.md",
+    "prompt_length": 4158
+  },
+  {
+    "id": "S51",
+    "name_zh": "手繪草圖",
+    "name_en": "Hand Drawn",
+    "file_path": "prompts/S51.md",
+    "prompt_length": 4206
+  },
+  {
+    "id": "S52",
+    "name_zh": "普普藝術",
+    "name_en": "Pop Art",
+    "file_path": "prompts/S52.md",
+    "prompt_length": 4121
+  },
+  {
+    "id": "S53",
+    "name_zh": "街頭塗鴉",
+    "name_en": "Graffiti",
+    "file_path": "prompts/S53.md",
+    "prompt_length": 4134
+  },
+  {
+    "id": "S54",
+    "name_zh": "新藝術",
+    "name_en": "Art Nouveau",
+    "file_path": "prompts/S54.md",
+    "prompt_length": 4172
+  },
+  {
+    "id": "S55",
+    "name_zh": "海洋風",
+    "name_en": "Oceanic",
+    "file_path": "prompts/S55.md",
+    "prompt_length": 4170
+  },
+  {
+    "id": "S56",
+    "name_zh": "森林風",
+    "name_en": "Forest",
+    "file_path": "prompts/S56.md",
+    "prompt_length": 4141
+  },
+  {
+    "id": "S57",
+    "name_zh": "沙漠風",
+    "name_en": "Desert",
+    "file_path": "prompts/S57.md",
+    "prompt_length": 4122
+  },
+  {
+    "id": "S58",
+    "name_zh": "極地風",
+    "name_en": "Polar",
+    "file_path": "prompts/S58.md",
+    "prompt_length": 4148
+  },
+  {
+    "id": "S59",
+    "name_zh": "叢林風",
+    "name_en": "Jungle",
+    "file_path": "prompts/S59.md",
+    "prompt_length": 4137
+  },
+  {
+    "id": "S60",
+    "name_zh": "火山風",
+    "name_en": "Volcanic",
+    "file_path": "prompts/S60.md",
+    "prompt_length": 4119
+  },
+  {
+    "id": "S61",
+    "name_zh": "皮革風",
+    "name_en": "Leather",
+    "file_path": "prompts/S61.md",
+    "prompt_length": 4176
+  },
+  {
+    "id": "S62",
+    "name_zh": "丹寧風",
+    "name_en": "Denim",
+    "file_path": "prompts/S62.md",
+    "prompt_length": 4120
+  },
+  {
+    "id": "S63",
+    "name_zh": "拉絲鋼",
+    "name_en": "Brushed Steel",
+    "file_path": "prompts/S63.md",
+    "prompt_length": 4168
+  },
+  {
+    "id": "S64",
+    "name_zh": "碳纖維",
+    "name_en": "Carbon Fiber",
+    "file_path": "prompts/S64.md",
+    "prompt_length": 4142
+  },
+  {
+    "id": "S65",
+    "name_zh": "彩繪玻璃",
+    "name_en": "Stained Glass",
+    "file_path": "prompts/S65.md",
+    "prompt_length": 4154
+  },
+  {
+    "id": "S66",
+    "name_zh": "針織風",
+    "name_en": "Knitwear",
+    "file_path": "prompts/S66.md",
+    "prompt_length": 4106
+  },
+  {
+    "id": "S67",
+    "name_zh": "賽博生化",
+    "name_en": "Cybernetic",
+    "file_path": "prompts/S67.md",
+    "prompt_length": 4147
+  },
+  {
+    "id": "S68",
+    "name_zh": "蒸汽龐克",
+    "name_en": "Steampunk",
+    "file_path": "prompts/S68.md",
+    "prompt_length": 4171
+  },
+  {
+    "id": "S69",
+    "name_zh": "外星異種",
+    "name_en": "Alien",
+    "file_path": "prompts/S69.md",
+    "prompt_length": 4121
+  },
+  {
+    "id": "S70",
+    "name_zh": "奇幻傳說",
+    "name_en": "Fantasy",
+    "file_path": "prompts/S70.md",
+    "prompt_length": 4193
+  },
+  {
+    "id": "S71",
+    "name_zh": "廢土生存",
+    "name_en": "Wasteland",
+    "file_path": "prompts/S71.md",
+    "prompt_length": 4121
+  },
+  {
+    "id": "S72",
+    "name_zh": "星艦指揮",
+    "name_en": "Starship",
+    "file_path": "prompts/S72.md",
+    "prompt_length": 4168
+  },
+  {
+    "id": "S73",
+    "name_zh": "印象派",
+    "name_en": "Impressionist",
+    "file_path": "prompts/S73.md",
+    "prompt_length": 4172
+  },
+  {
+    "id": "S74",
+    "name_zh": "立體派",
+    "name_en": "Cubist",
+    "file_path": "prompts/S74.md",
+    "prompt_length": 4115
+  },
+  {
+    "id": "S75",
+    "name_zh": "超現實",
+    "name_en": "Surrealist",
+    "file_path": "prompts/S75.md",
+    "prompt_length": 4160
+  },
+  {
+    "id": "S76",
+    "name_zh": "文藝復興",
+    "name_en": "Renaissance",
+    "file_path": "prompts/S76.md",
+    "prompt_length": 4135
+  },
+  {
+    "id": "S77",
+    "name_zh": "浮世繪",
+    "name_en": "Ukiyo-e",
+    "file_path": "prompts/S77.md",
+    "prompt_length": 4154
+  },
+  {
+    "id": "S78",
+    "name_zh": "哥德式",
+    "name_en": "Gothic",
+    "file_path": "prompts/S78.md",
+    "prompt_length": 4106
+  },
+  {
+    "id": "S79",
+    "name_zh": "企業簡潔",
+    "name_en": "Corporate Clean",
+    "file_path": "prompts/S79.md",
+    "prompt_length": 4133
+  },
+  {
+    "id": "S80",
+    "name_zh": "新創活力",
+    "name_en": "Startup Vibrant",
+    "file_path": "prompts/S80.md",
+    "prompt_length": 4125
+  },
+  {
+    "id": "S81",
+    "name_zh": "企業深藍",
+    "name_en": "Enterprise Blue",
+    "file_path": "prompts/S81.md",
+    "prompt_length": 4152
+  },
+  {
+    "id": "S82",
+    "name_zh": "金融信賴",
+    "name_en": "Fintech Trust",
+    "file_path": "prompts/S82.md",
+    "prompt_length": 4116
+  },
+  {
+    "id": "S83",
+    "name_zh": "醫療健康",
+    "name_en": "Health Medical",
+    "file_path": "prompts/S83.md",
+    "prompt_length": 4095
+  },
+  {
+    "id": "S84",
+    "name_zh": "環保生態",
+    "name_en": "Eco Green",
+    "file_path": "prompts/S84.md",
+    "prompt_length": 4115
+  },
+  {
+    "id": "S85",
+    "name_zh": "童趣玩樂",
+    "name_en": "Kids Playful",
+    "file_path": "prompts/S85.md",
+    "prompt_length": 4107
+  },
+  {
+    "id": "S86",
+    "name_zh": "電競 RGB",
+    "name_en": "Gamer RGB",
+    "file_path": "prompts/S86.md",
+    "prompt_length": 4071
+  },
+  {
+    "id": "S87",
+    "name_zh": "奢華黑金",
+    "name_en": "Luxury Gold",
+    "file_path": "prompts/S87.md",
+    "prompt_length": 4127
+  },
+  {
+    "id": "S88",
+    "name_zh": "冷冽銀白",
+    "name_en": "Luxury Silver",
+    "file_path": "prompts/S88.md",
+    "prompt_length": 4085
+  },
+  {
+    "id": "S89",
+    "name_zh": "極簡人文",
+    "name_en": "Minimalist Serif",
+    "file_path": "prompts/S89.md",
+    "prompt_length": 4116
+  },
+  {
+    "id": "S90",
+    "name_zh": "野獸派撞色",
+    "name_en": "Brutalist Color",
+    "file_path": "prompts/S90.md",
+    "prompt_length": 4064
+  },
+  {
+    "id": "S91",
+    "name_zh": "電子紙",
+    "name_en": "E-Ink",
+    "file_path": "prompts/S91.md",
+    "prompt_length": 4045
+  },
+  {
+    "id": "S92",
+    "name_zh": "OLED 極黑",
+    "name_en": "OLED Black",
+    "file_path": "prompts/S92.md",
+    "prompt_length": 4041
+  },
+  {
+    "id": "S93",
+    "name_zh": "復古終端機",
+    "name_en": "Terminal Retro",
+    "file_path": "prompts/S93.md",
+    "prompt_length": 4089
+  },
+  {
+    "id": "S94",
+    "name_zh": "代碼編輯器",
+    "name_en": "Code Editor",
+    "file_path": "prompts/S94.md",
+    "prompt_length": 4111
+  },
+  {
+    "id": "S95",
+    "name_zh": "數據儀表板",
+    "name_en": "Data Dashboard",
+    "file_path": "prompts/S95.md",
+    "prompt_length": 4109
+  },
+  {
+    "id": "S96",
+    "name_zh": "科幻 HUD",
+    "name_en": "Sci-Fi HUD",
+    "file_path": "prompts/S96.md",
+    "prompt_length": 4087
+  },
+  {
+    "id": "S97",
+    "name_zh": "毛玻璃",
+    "name_en": "Frosted Glass",
+    "file_path": "prompts/S97.md",
+    "prompt_length": 4128
+  },
+  {
+    "id": "S98",
+    "name_zh": "壓克力流體",
+    "name_en": "Neomorphism",
+    "file_path": "prompts/S98.md",
+    "prompt_length": 4089
+  },
+  {
+    "id": "S99",
+    "name_zh": "Material You",
+    "name_en": "Material You",
+    "file_path": "prompts/S99.md",
+    "prompt_length": 4084
+  },
+  {
+    "id": "S100",
+    "name_zh": "終極介面",
+    "name_en": "The Ultimate",
+    "file_path": "prompts/S100.md",
+    "prompt_length": 4141
+  }
+]

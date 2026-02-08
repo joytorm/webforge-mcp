@@ -1,0 +1,3239 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-02-07T21:50:59.140Z",
+  "description": "WebForge Design System — 40 curated palettes with mood, industry matching, and CSS variables",
+  "typographyScale": {
+    "h1": {
+      "size": "3.5rem",
+      "lineHeight": "1.1",
+      "weight": "800",
+      "letterSpacing": "-0.02em"
+    },
+    "h2": {
+      "size": "2.5rem",
+      "lineHeight": "1.2",
+      "weight": "700",
+      "letterSpacing": "-0.01em"
+    },
+    "h3": {
+      "size": "1.875rem",
+      "lineHeight": "1.3",
+      "weight": "600",
+      "letterSpacing": "0"
+    },
+    "h4": {
+      "size": "1.5rem",
+      "lineHeight": "1.4",
+      "weight": "600",
+      "letterSpacing": "0"
+    },
+    "h5": {
+      "size": "1.25rem",
+      "lineHeight": "1.5",
+      "weight": "600",
+      "letterSpacing": "0"
+    },
+    "h6": {
+      "size": "1.125rem",
+      "lineHeight": "1.5",
+      "weight": "600",
+      "letterSpacing": "0"
+    },
+    "body": {
+      "size": "1rem",
+      "lineHeight": "1.75",
+      "weight": "400",
+      "letterSpacing": "0"
+    },
+    "bodyLarge": {
+      "size": "1.125rem",
+      "lineHeight": "1.75",
+      "weight": "400",
+      "letterSpacing": "0"
+    },
+    "small": {
+      "size": "0.875rem",
+      "lineHeight": "1.5",
+      "weight": "400",
+      "letterSpacing": "0"
+    },
+    "caption": {
+      "size": "0.75rem",
+      "lineHeight": "1.5",
+      "weight": "400",
+      "letterSpacing": "0.02em"
+    }
+  },
+  "palettes": [
+    {
+      "id": "P01",
+      "name": "Corporate Blue",
+      "mood": [
+        "profesional",
+        "confianza",
+        "corporativo",
+        "serio"
+      ],
+      "industries": [
+        "Fintech",
+        "SaaS B2B",
+        "Consultoría",
+        "Legal",
+        "Seguros"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a0a0f",
+          "background": "#f8f9fc",
+          "primary": "#1e40af",
+          "secondary": "#dbeafe",
+          "accent": "#3b82f6"
+        },
+        "dark": {
+          "text": "#f0f4ff",
+          "background": "#0a0f1e",
+          "primary": "#60a5fa",
+          "secondary": "#1e293b",
+          "accent": "#3b82f6"
+        }
+      },
+      "typography": {
+        "heading": "Inter",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "8px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 240 20% 5%;\n  --background: 225 40% 98%;\n  --primary: 226 71% 40%;\n  --secondary: 214 95% 93%;\n  --accent: 217 91% 60%;",
+        "dark": "--text: 224 100% 97%;\n  --background: 225 50% 8%;\n  --primary: 213 94% 68%;\n  --secondary: 217 33% 17%;\n  --accent: 217 91% 60%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#1e40af",
+            "foreground": "#f8f9fc"
+          },
+          "secondary": {
+            "DEFAULT": "#dbeafe",
+            "foreground": "#0a0a0f"
+          },
+          "accent": {
+            "DEFAULT": "#3b82f6",
+            "foreground": "#f8f9fc"
+          },
+          "background": "#f8f9fc",
+          "foreground": "#0a0a0f"
+        },
+        "fontFamily": {
+          "heading": [
+            "Inter",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "name": "Slate Professional",
+      "mood": [
+        "elegante",
+        "neutro",
+        "sofisticado",
+        "minimalista"
+      ],
+      "industries": [
+        "Agencia",
+        "Portfolio",
+        "Arquitectura",
+        "Diseño",
+        "Moda"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0f172a",
+          "background": "#f8fafc",
+          "primary": "#334155",
+          "secondary": "#e2e8f0",
+          "accent": "#475569"
+        },
+        "dark": {
+          "text": "#f1f5f9",
+          "background": "#0f172a",
+          "primary": "#94a3b8",
+          "secondary": "#1e293b",
+          "accent": "#64748b"
+        }
+      },
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Inter",
+        "mono": "Fira Code"
+      },
+      "radius": "6px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 222 47% 11%;\n  --background: 210 40% 98%;\n  --primary: 215 25% 27%;\n  --secondary: 214 32% 91%;\n  --accent: 215 19% 35%;",
+        "dark": "--text: 210 40% 96%;\n  --background: 222 47% 11%;\n  --primary: 215 20% 65%;\n  --secondary: 217 33% 17%;\n  --accent: 215 16% 47%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#334155",
+            "foreground": "#f8fafc"
+          },
+          "secondary": {
+            "DEFAULT": "#e2e8f0",
+            "foreground": "#0f172a"
+          },
+          "accent": {
+            "DEFAULT": "#475569",
+            "foreground": "#f8fafc"
+          },
+          "background": "#f8fafc",
+          "foreground": "#0f172a"
+        },
+        "fontFamily": {
+          "heading": [
+            "Plus Jakarta Sans",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "6px"
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "name": "Navy Trust",
+      "mood": [
+        "confianza",
+        "autoridad",
+        "estable",
+        "institucional"
+      ],
+      "industries": [
+        "Banca",
+        "Gobierno",
+        "Educación",
+        "Salud",
+        "Inmobiliaria"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0c1222",
+          "background": "#f5f7fa",
+          "primary": "#1e3a5f",
+          "secondary": "#d4e4f7",
+          "accent": "#2563eb"
+        },
+        "dark": {
+          "text": "#e8edf5",
+          "background": "#0c1222",
+          "primary": "#5b9bd5",
+          "secondary": "#162740",
+          "accent": "#3b82f6"
+        }
+      },
+      "typography": {
+        "heading": "Merriweather",
+        "body": "Source Sans 3",
+        "mono": "Source Code Pro"
+      },
+      "radius": "8px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 224 48% 9%;\n  --background: 216 33% 97%;\n  --primary: 214 52% 25%;\n  --secondary: 213 69% 90%;\n  --accent: 221 83% 53%;",
+        "dark": "--text: 217 39% 94%;\n  --background: 224 48% 9%;\n  --primary: 209 59% 60%;\n  --secondary: 216 49% 17%;\n  --accent: 217 91% 60%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#1e3a5f",
+            "foreground": "#f5f7fa"
+          },
+          "secondary": {
+            "DEFAULT": "#d4e4f7",
+            "foreground": "#0c1222"
+          },
+          "accent": {
+            "DEFAULT": "#2563eb",
+            "foreground": "#f5f7fa"
+          },
+          "background": "#f5f7fa",
+          "foreground": "#0c1222"
+        },
+        "fontFamily": {
+          "heading": [
+            "Merriweather",
+            "sans-serif"
+          ],
+          "body": [
+            "Source Sans 3",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "name": "Indigo SaaS",
+      "mood": [
+        "moderno",
+        "tech",
+        "innovador",
+        "limpio"
+      ],
+      "industries": [
+        "SaaS",
+        "Startup Tech",
+        "AI/ML",
+        "DevTools",
+        "Cloud"
+      ],
+      "colors": {
+        "light": {
+          "text": "#111827",
+          "background": "#fafbff",
+          "primary": "#4f46e5",
+          "secondary": "#e0e7ff",
+          "accent": "#6366f1"
+        },
+        "dark": {
+          "text": "#e0e7ff",
+          "background": "#0f0e1a",
+          "primary": "#818cf8",
+          "secondary": "#1e1b4b",
+          "accent": "#6366f1"
+        }
+      },
+      "typography": {
+        "heading": "Inter",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "12px",
+      "category": "tech",
+      "cssVariables": {
+        "light": "--text: 221 39% 11%;\n  --background: 228 100% 99%;\n  --primary: 243 75% 59%;\n  --secondary: 226 100% 94%;\n  --accent: 239 84% 67%;",
+        "dark": "--text: 226 100% 94%;\n  --background: 245 30% 8%;\n  --primary: 234 89% 74%;\n  --secondary: 244 47% 20%;\n  --accent: 239 84% 67%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#4f46e5",
+            "foreground": "#fafbff"
+          },
+          "secondary": {
+            "DEFAULT": "#e0e7ff",
+            "foreground": "#111827"
+          },
+          "accent": {
+            "DEFAULT": "#6366f1",
+            "foreground": "#fafbff"
+          },
+          "background": "#fafbff",
+          "foreground": "#111827"
+        },
+        "fontFamily": {
+          "heading": [
+            "Inter",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "name": "Deep Violet",
+      "mood": [
+        "premium",
+        "creativo",
+        "exclusivo",
+        "lujoso"
+      ],
+      "industries": [
+        "Fintech Premium",
+        "Crypto",
+        "Eventos VIP",
+        "Entretenimiento",
+        "Gaming"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a0a2e",
+          "background": "#faf5ff",
+          "primary": "#7c3aed",
+          "secondary": "#ede9fe",
+          "accent": "#a78bfa"
+        },
+        "dark": {
+          "text": "#f5f0ff",
+          "background": "#0f0a1e",
+          "primary": "#a78bfa",
+          "secondary": "#1e1533",
+          "accent": "#7c3aed"
+        }
+      },
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "DM Sans",
+        "mono": "Fira Code"
+      },
+      "radius": "12px",
+      "category": "premium",
+      "cssVariables": {
+        "light": "--text: 267 64% 11%;\n  --background: 270 100% 98%;\n  --primary: 262 83% 58%;\n  --secondary: 251 91% 95%;\n  --accent: 255 92% 76%;",
+        "dark": "--text: 260 100% 97%;\n  --background: 255 50% 8%;\n  --primary: 255 92% 76%;\n  --secondary: 258 42% 14%;\n  --accent: 262 83% 58%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#7c3aed",
+            "foreground": "#faf5ff"
+          },
+          "secondary": {
+            "DEFAULT": "#ede9fe",
+            "foreground": "#1a0a2e"
+          },
+          "accent": {
+            "DEFAULT": "#a78bfa",
+            "foreground": "#faf5ff"
+          },
+          "background": "#faf5ff",
+          "foreground": "#1a0a2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Space Grotesk",
+            "sans-serif"
+          ],
+          "body": [
+            "DM Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "name": "Forest Green",
+      "mood": [
+        "natural",
+        "orgánico",
+        "sostenible",
+        "fresco"
+      ],
+      "industries": [
+        "Eco-friendly",
+        "Alimentación orgánica",
+        "Yoga/Wellness",
+        "Jardinería",
+        "Turismo rural"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0d1f0d",
+          "background": "#f5faf5",
+          "primary": "#166534",
+          "secondary": "#dcfce7",
+          "accent": "#22c55e"
+        },
+        "dark": {
+          "text": "#ecfdf5",
+          "background": "#0d1a0d",
+          "primary": "#4ade80",
+          "secondary": "#14301d",
+          "accent": "#22c55e"
+        }
+      },
+      "typography": {
+        "heading": "DM Serif Display",
+        "body": "Nunito",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "8px",
+      "category": "natural",
+      "cssVariables": {
+        "light": "--text: 120 41% 9%;\n  --background: 120 33% 97%;\n  --primary: 143 64% 24%;\n  --secondary: 141 84% 93%;\n  --accent: 142 71% 45%;",
+        "dark": "--text: 152 81% 96%;\n  --background: 120 33% 8%;\n  --primary: 142 69% 58%;\n  --secondary: 139 41% 13%;\n  --accent: 142 71% 45%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#166534",
+            "foreground": "#f5faf5"
+          },
+          "secondary": {
+            "DEFAULT": "#dcfce7",
+            "foreground": "#0d1f0d"
+          },
+          "accent": {
+            "DEFAULT": "#22c55e",
+            "foreground": "#f5faf5"
+          },
+          "background": "#f5faf5",
+          "foreground": "#0d1f0d"
+        },
+        "fontFamily": {
+          "heading": [
+            "DM Serif Display",
+            "sans-serif"
+          ],
+          "body": [
+            "Nunito",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "name": "Sage Calm",
+      "mood": [
+        "calmado",
+        "zen",
+        "equilibrado",
+        "suave"
+      ],
+      "industries": [
+        "Spa",
+        "Meditación",
+        "Terapia",
+        "Herboristería",
+        "Wellness"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a2e1a",
+          "background": "#f6f9f4",
+          "primary": "#5f7c5f",
+          "secondary": "#e8efe4",
+          "accent": "#7da07d"
+        },
+        "dark": {
+          "text": "#dce8dc",
+          "background": "#121e12",
+          "primary": "#8fbc8f",
+          "secondary": "#1a2e1a",
+          "accent": "#6b9e6b"
+        }
+      },
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Lora",
+        "mono": "Courier Prime"
+      },
+      "radius": "16px",
+      "category": "natural",
+      "cssVariables": {
+        "light": "--text: 120 28% 14%;\n  --background: 96 29% 97%;\n  --primary: 120 13% 43%;\n  --secondary: 98 26% 92%;\n  --accent: 120 16% 56%;",
+        "dark": "--text: 120 21% 89%;\n  --background: 120 25% 9%;\n  --primary: 120 25% 65%;\n  --secondary: 120 28% 14%;\n  --accent: 120 21% 52%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#5f7c5f",
+            "foreground": "#f6f9f4"
+          },
+          "secondary": {
+            "DEFAULT": "#e8efe4",
+            "foreground": "#1a2e1a"
+          },
+          "accent": {
+            "DEFAULT": "#7da07d",
+            "foreground": "#f6f9f4"
+          },
+          "background": "#f6f9f4",
+          "foreground": "#1a2e1a"
+        },
+        "fontFamily": {
+          "heading": [
+            "Playfair Display",
+            "sans-serif"
+          ],
+          "body": [
+            "Lora",
+            "sans-serif"
+          ],
+          "mono": [
+            "Courier Prime",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "name": "Earth Tone",
+      "mood": [
+        "cálido",
+        "rústico",
+        "artesanal",
+        "acogedor"
+      ],
+      "industries": [
+        "Café",
+        "Panadería",
+        "Restaurante",
+        "Cerámica",
+        "Muebles artesanales"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2c1810",
+          "background": "#fdf8f4",
+          "primary": "#92400e",
+          "secondary": "#fef3c7",
+          "accent": "#d97706"
+        },
+        "dark": {
+          "text": "#fef3e2",
+          "background": "#1a0f08",
+          "primary": "#fbbf24",
+          "secondary": "#2c1810",
+          "accent": "#d97706"
+        }
+      },
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Outfit",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "8px",
+      "category": "cálido",
+      "cssVariables": {
+        "light": "--text: 17 47% 12%;\n  --background: 27 69% 97%;\n  --primary: 23 83% 31%;\n  --secondary: 48 96% 89%;\n  --accent: 32 95% 44%;",
+        "dark": "--text: 36 93% 94%;\n  --background: 23 53% 7%;\n  --primary: 43 96% 56%;\n  --secondary: 17 47% 12%;\n  --accent: 32 95% 44%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#92400e",
+            "foreground": "#fdf8f4"
+          },
+          "secondary": {
+            "DEFAULT": "#fef3c7",
+            "foreground": "#2c1810"
+          },
+          "accent": {
+            "DEFAULT": "#d97706",
+            "foreground": "#fdf8f4"
+          },
+          "background": "#fdf8f4",
+          "foreground": "#2c1810"
+        },
+        "fontFamily": {
+          "heading": [
+            "Fraunces",
+            "sans-serif"
+          ],
+          "body": [
+            "Outfit",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "name": "Terracotta",
+      "mood": [
+        "mediterráneo",
+        "artesanal",
+        "auténtico",
+        "cálido"
+      ],
+      "industries": [
+        "Alfarería",
+        "Vinos",
+        "Restaurante mediterráneo",
+        "Decoración",
+        "Turismo"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e1a0e",
+          "background": "#fef7f0",
+          "primary": "#c2410c",
+          "secondary": "#ffedd5",
+          "accent": "#ea580c"
+        },
+        "dark": {
+          "text": "#fef0e0",
+          "background": "#1a0e06",
+          "primary": "#fb923c",
+          "secondary": "#2e1a0e",
+          "accent": "#ea580c"
+        }
+      },
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Karla",
+        "mono": "Source Code Pro"
+      },
+      "radius": "4px",
+      "category": "cálido",
+      "cssVariables": {
+        "light": "--text: 23 53% 12%;\n  --background: 30 88% 97%;\n  --primary: 17 88% 40%;\n  --secondary: 34 100% 92%;\n  --accent: 21 90% 48%;",
+        "dark": "--text: 32 94% 94%;\n  --background: 24 63% 6%;\n  --primary: 27 96% 61%;\n  --secondary: 23 53% 12%;\n  --accent: 21 90% 48%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#c2410c",
+            "foreground": "#fef7f0"
+          },
+          "secondary": {
+            "DEFAULT": "#ffedd5",
+            "foreground": "#2e1a0e"
+          },
+          "accent": {
+            "DEFAULT": "#ea580c",
+            "foreground": "#fef7f0"
+          },
+          "background": "#fef7f0",
+          "foreground": "#2e1a0e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cormorant Garamond",
+            "sans-serif"
+          ],
+          "body": [
+            "Karla",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "name": "Ocean Breeze",
+      "mood": [
+        "fresco",
+        "relajado",
+        "costero",
+        "limpio"
+      ],
+      "industries": [
+        "Beach resort",
+        "Surf shop",
+        "Marisquería",
+        "Náutica",
+        "Turismo costa"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a1929",
+          "background": "#f0f9ff",
+          "primary": "#0284c7",
+          "secondary": "#e0f2fe",
+          "accent": "#06b6d4"
+        },
+        "dark": {
+          "text": "#e0f2fe",
+          "background": "#0a1520",
+          "primary": "#38bdf8",
+          "secondary": "#0c2a3e",
+          "accent": "#06b6d4"
+        }
+      },
+      "typography": {
+        "heading": "Outfit",
+        "body": "Inter",
+        "mono": "Fira Code"
+      },
+      "radius": "12px",
+      "category": "fresco",
+      "cssVariables": {
+        "light": "--text: 211 61% 10%;\n  --background: 204 100% 97%;\n  --primary: 200 98% 39%;\n  --secondary: 204 94% 94%;\n  --accent: 189 94% 43%;",
+        "dark": "--text: 204 94% 94%;\n  --background: 210 52% 8%;\n  --primary: 198 93% 60%;\n  --secondary: 204 68% 15%;\n  --accent: 189 94% 43%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#0284c7",
+            "foreground": "#f0f9ff"
+          },
+          "secondary": {
+            "DEFAULT": "#e0f2fe",
+            "foreground": "#0a1929"
+          },
+          "accent": {
+            "DEFAULT": "#06b6d4",
+            "foreground": "#f0f9ff"
+          },
+          "background": "#f0f9ff",
+          "foreground": "#0a1929"
+        },
+        "fontFamily": {
+          "heading": [
+            "Outfit",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "name": "Sunrise Energy",
+      "mood": [
+        "energético",
+        "optimista",
+        "joven",
+        "dinámico"
+      ],
+      "industries": [
+        "Fitness",
+        "Startup",
+        "Delivery",
+        "App móvil",
+        "Eventos"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a0a00",
+          "background": "#fffbf5",
+          "primary": "#ea580c",
+          "secondary": "#fff7ed",
+          "accent": "#f59e0b"
+        },
+        "dark": {
+          "text": "#fff5e6",
+          "background": "#1a0a00",
+          "primary": "#fb923c",
+          "secondary": "#2e1400",
+          "accent": "#f59e0b"
+        }
+      },
+      "typography": {
+        "heading": "Sora",
+        "body": "DM Sans",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "16px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 23 100% 5%;\n  --background: 36 100% 98%;\n  --primary: 21 90% 48%;\n  --secondary: 33 100% 96%;\n  --accent: 38 92% 50%;",
+        "dark": "--text: 36 100% 95%;\n  --background: 23 100% 5%;\n  --primary: 27 96% 61%;\n  --secondary: 26 100% 9%;\n  --accent: 38 92% 50%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#ea580c",
+            "foreground": "#fffbf5"
+          },
+          "secondary": {
+            "DEFAULT": "#fff7ed",
+            "foreground": "#1a0a00"
+          },
+          "accent": {
+            "DEFAULT": "#f59e0b",
+            "foreground": "#fffbf5"
+          },
+          "background": "#fffbf5",
+          "foreground": "#1a0a00"
+        },
+        "fontFamily": {
+          "heading": [
+            "Sora",
+            "sans-serif"
+          ],
+          "body": [
+            "DM Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "name": "Electric Coral",
+      "mood": [
+        "vibrante",
+        "audaz",
+        "moderno",
+        "llamativo"
+      ],
+      "industries": [
+        "Moda joven",
+        "Música",
+        "Club nocturno",
+        "Streetwear",
+        "Redes sociales"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a0612",
+          "background": "#fff5f7",
+          "primary": "#e11d48",
+          "secondary": "#ffe4e6",
+          "accent": "#fb7185"
+        },
+        "dark": {
+          "text": "#ffe4e6",
+          "background": "#1a0612",
+          "primary": "#fb7185",
+          "secondary": "#2e0a1e",
+          "accent": "#e11d48"
+        }
+      },
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter",
+        "mono": "Fira Code"
+      },
+      "radius": "16px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 324 63% 6%;\n  --background: 348 100% 98%;\n  --primary: 347 77% 50%;\n  --secondary: 356 100% 95%;\n  --accent: 351 95% 71%;",
+        "dark": "--text: 356 100% 95%;\n  --background: 324 63% 6%;\n  --primary: 351 95% 71%;\n  --secondary: 327 64% 11%;\n  --accent: 347 77% 50%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#e11d48",
+            "foreground": "#fff5f7"
+          },
+          "secondary": {
+            "DEFAULT": "#ffe4e6",
+            "foreground": "#1a0612"
+          },
+          "accent": {
+            "DEFAULT": "#fb7185",
+            "foreground": "#fff5f7"
+          },
+          "background": "#fff5f7",
+          "foreground": "#1a0612"
+        },
+        "fontFamily": {
+          "heading": [
+            "Space Grotesk",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P13",
+      "name": "Neon Lime",
+      "mood": [
+        "joven",
+        "deportivo",
+        "tech",
+        "fresco"
+      ],
+      "industries": [
+        "Deportes",
+        "Esports",
+        "Bebidas energéticas",
+        "Tech startup",
+        "Fitness app"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a1a00",
+          "background": "#f7fff0",
+          "primary": "#65a30d",
+          "secondary": "#ecfccb",
+          "accent": "#84cc16"
+        },
+        "dark": {
+          "text": "#ecfccb",
+          "background": "#0a1200",
+          "primary": "#a3e635",
+          "secondary": "#1a2e00",
+          "accent": "#84cc16"
+        }
+      },
+      "typography": {
+        "heading": "Lexend",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "12px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 97 100% 5%;\n  --background: 92 100% 97%;\n  --primary: 85 85% 35%;\n  --secondary: 80 89% 89%;\n  --accent: 84 81% 44%;",
+        "dark": "--text: 80 89% 89%;\n  --background: 87 100% 4%;\n  --primary: 83 78% 55%;\n  --secondary: 86 100% 9%;\n  --accent: 84 81% 44%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#65a30d",
+            "foreground": "#f7fff0"
+          },
+          "secondary": {
+            "DEFAULT": "#ecfccb",
+            "foreground": "#0a1a00"
+          },
+          "accent": {
+            "DEFAULT": "#84cc16",
+            "foreground": "#f7fff0"
+          },
+          "background": "#f7fff0",
+          "foreground": "#0a1a00"
+        },
+        "fontFamily": {
+          "heading": [
+            "Lexend",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P14",
+      "name": "Hot Pink",
+      "mood": [
+        "divertido",
+        "femenino",
+        "atrevido",
+        "pop"
+      ],
+      "industries": [
+        "Belleza",
+        "Moda",
+        "Dulcería",
+        "Influencer",
+        "Lifestyle"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e0a20",
+          "background": "#fff5f9",
+          "primary": "#db2777",
+          "secondary": "#fce7f3",
+          "accent": "#ec4899"
+        },
+        "dark": {
+          "text": "#fce7f3",
+          "background": "#1a0612",
+          "primary": "#f472b6",
+          "secondary": "#2e0a20",
+          "accent": "#ec4899"
+        }
+      },
+      "typography": {
+        "heading": "Poppins",
+        "body": "Nunito",
+        "mono": "Source Code Pro"
+      },
+      "radius": "20px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 323 64% 11%;\n  --background: 336 100% 98%;\n  --primary: 333 71% 51%;\n  --secondary: 326 78% 95%;\n  --accent: 330 81% 60%;",
+        "dark": "--text: 326 78% 95%;\n  --background: 324 63% 6%;\n  --primary: 329 86% 70%;\n  --secondary: 323 64% 11%;\n  --accent: 330 81% 60%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#db2777",
+            "foreground": "#fff5f9"
+          },
+          "secondary": {
+            "DEFAULT": "#fce7f3",
+            "foreground": "#2e0a20"
+          },
+          "accent": {
+            "DEFAULT": "#ec4899",
+            "foreground": "#fff5f9"
+          },
+          "background": "#fff5f9",
+          "foreground": "#2e0a20"
+        },
+        "fontFamily": {
+          "heading": [
+            "Poppins",
+            "sans-serif"
+          ],
+          "body": [
+            "Nunito",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "20px"
+        }
+      }
+    },
+    {
+      "id": "P15",
+      "name": "Golden Luxury",
+      "mood": [
+        "lujoso",
+        "exclusivo",
+        "premium",
+        "sofisticado"
+      ],
+      "industries": [
+        "Joyería",
+        "Relojería",
+        "Hotel 5*",
+        "Inmobiliaria lujo",
+        "Moda alta gama"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a1000",
+          "background": "#fffdf5",
+          "primary": "#92700c",
+          "secondary": "#fef9c3",
+          "accent": "#ca8a04"
+        },
+        "dark": {
+          "text": "#fef9c3",
+          "background": "#120e00",
+          "primary": "#eab308",
+          "secondary": "#1a1400",
+          "accent": "#ca8a04"
+        }
+      },
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "EB Garamond",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "2px",
+      "category": "premium",
+      "cssVariables": {
+        "light": "--text: 37 100% 5%;\n  --background: 48 100% 98%;\n  --primary: 45 85% 31%;\n  --secondary: 55 97% 88%;\n  --accent: 41 96% 40%;",
+        "dark": "--text: 55 97% 88%;\n  --background: 47 100% 4%;\n  --primary: 45 93% 47%;\n  --secondary: 46 100% 5%;\n  --accent: 41 96% 40%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#92700c",
+            "foreground": "#fffdf5"
+          },
+          "secondary": {
+            "DEFAULT": "#fef9c3",
+            "foreground": "#1a1000"
+          },
+          "accent": {
+            "DEFAULT": "#ca8a04",
+            "foreground": "#fffdf5"
+          },
+          "background": "#fffdf5",
+          "foreground": "#1a1000"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cormorant Garamond",
+            "sans-serif"
+          ],
+          "body": [
+            "EB Garamond",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "2px"
+        }
+      }
+    },
+    {
+      "id": "P16",
+      "name": "Midnight Mono",
+      "mood": [
+        "oscuro",
+        "minimalista",
+        "editorial",
+        "serio"
+      ],
+      "industries": [
+        "Fotografía",
+        "Portfolio",
+        "Arquitectura",
+        "Galería arte",
+        "Estudio diseño"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a0a0a",
+          "background": "#fafafa",
+          "primary": "#171717",
+          "secondary": "#f5f5f5",
+          "accent": "#404040"
+        },
+        "dark": {
+          "text": "#fafafa",
+          "background": "#0a0a0a",
+          "primary": "#e5e5e5",
+          "secondary": "#171717",
+          "accent": "#a3a3a3"
+        }
+      },
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "0px",
+      "category": "minimal",
+      "cssVariables": {
+        "light": "--text: 0 0% 4%;\n  --background: 0 0% 98%;\n  --primary: 0 0% 9%;\n  --secondary: 0 0% 96%;\n  --accent: 0 0% 25%;",
+        "dark": "--text: 0 0% 98%;\n  --background: 0 0% 4%;\n  --primary: 0 0% 90%;\n  --secondary: 0 0% 9%;\n  --accent: 0 0% 64%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#171717",
+            "foreground": "#fafafa"
+          },
+          "secondary": {
+            "DEFAULT": "#f5f5f5",
+            "foreground": "#0a0a0a"
+          },
+          "accent": {
+            "DEFAULT": "#404040",
+            "foreground": "#fafafa"
+          },
+          "background": "#fafafa",
+          "foreground": "#0a0a0a"
+        },
+        "fontFamily": {
+          "heading": [
+            "Playfair Display",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "0px"
+        }
+      }
+    },
+    {
+      "id": "P17",
+      "name": "Dark Elegance",
+      "mood": [
+        "elegante",
+        "nocturno",
+        "premium",
+        "sofisticado"
+      ],
+      "industries": [
+        "Bar cocktails",
+        "Club",
+        "Cine",
+        "Música",
+        "Automotive"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a1a2e",
+          "background": "#f5f5fa",
+          "primary": "#16213e",
+          "secondary": "#e2e2f0",
+          "accent": "#0f3460"
+        },
+        "dark": {
+          "text": "#eaeaf5",
+          "background": "#0a0a1a",
+          "primary": "#e94560",
+          "secondary": "#16213e",
+          "accent": "#533483"
+        }
+      },
+      "typography": {
+        "heading": "Cinzel",
+        "body": "Raleway",
+        "mono": "Fira Code"
+      },
+      "radius": "4px",
+      "category": "premium",
+      "cssVariables": {
+        "light": "--text: 240 28% 14%;\n  --background: 240 33% 97%;\n  --primary: 224 48% 16%;\n  --secondary: 240 32% 91%;\n  --accent: 213 73% 22%;",
+        "dark": "--text: 240 35% 94%;\n  --background: 240 44% 7%;\n  --primary: 350 79% 59%;\n  --secondary: 224 48% 16%;\n  --accent: 264 43% 36%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#16213e",
+            "foreground": "#f5f5fa"
+          },
+          "secondary": {
+            "DEFAULT": "#e2e2f0",
+            "foreground": "#1a1a2e"
+          },
+          "accent": {
+            "DEFAULT": "#0f3460",
+            "foreground": "#f5f5fa"
+          },
+          "background": "#f5f5fa",
+          "foreground": "#1a1a2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cinzel",
+            "sans-serif"
+          ],
+          "body": [
+            "Raleway",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P18",
+      "name": "Carbon Tech",
+      "mood": [
+        "tech",
+        "futurista",
+        "oscuro",
+        "potente"
+      ],
+      "industries": [
+        "Cybersecurity",
+        "DevTools",
+        "Gaming",
+        "Hardware",
+        "AI"
+      ],
+      "colors": {
+        "light": {
+          "text": "#09090b",
+          "background": "#fafafa",
+          "primary": "#18181b",
+          "secondary": "#f4f4f5",
+          "accent": "#22d3ee"
+        },
+        "dark": {
+          "text": "#fafafa",
+          "background": "#09090b",
+          "primary": "#22d3ee",
+          "secondary": "#18181b",
+          "accent": "#06b6d4"
+        }
+      },
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "IBM Plex Sans",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "8px",
+      "category": "tech",
+      "cssVariables": {
+        "light": "--text: 240 10% 4%;\n  --background: 0 0% 98%;\n  --primary: 240 6% 10%;\n  --secondary: 240 5% 96%;\n  --accent: 188 86% 53%;",
+        "dark": "--text: 0 0% 98%;\n  --background: 240 10% 4%;\n  --primary: 188 86% 53%;\n  --secondary: 240 6% 10%;\n  --accent: 189 94% 43%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#18181b",
+            "foreground": "#fafafa"
+          },
+          "secondary": {
+            "DEFAULT": "#f4f4f5",
+            "foreground": "#09090b"
+          },
+          "accent": {
+            "DEFAULT": "#22d3ee",
+            "foreground": "#fafafa"
+          },
+          "background": "#fafafa",
+          "foreground": "#09090b"
+        },
+        "fontFamily": {
+          "heading": [
+            "Space Grotesk",
+            "sans-serif"
+          ],
+          "body": [
+            "IBM Plex Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P19",
+      "name": "Creative Purple",
+      "mood": [
+        "creativo",
+        "imaginativo",
+        "artístico",
+        "inspirador"
+      ],
+      "industries": [
+        "Agencia creativa",
+        "Estudio diseño",
+        "Ilustración",
+        "Branding",
+        "Fotografía"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1e0a2e",
+          "background": "#fdf4ff",
+          "primary": "#9333ea",
+          "secondary": "#f3e8ff",
+          "accent": "#a855f7"
+        },
+        "dark": {
+          "text": "#f3e8ff",
+          "background": "#0f051a",
+          "primary": "#c084fc",
+          "secondary": "#1e0a2e",
+          "accent": "#a855f7"
+        }
+      },
+      "typography": {
+        "heading": "Cabinet Grotesk",
+        "body": "Satoshi",
+        "mono": "Fira Code"
+      },
+      "radius": "16px",
+      "category": "creativo",
+      "cssVariables": {
+        "light": "--text: 273 64% 11%;\n  --background: 289 100% 98%;\n  --primary: 271 81% 56%;\n  --secondary: 269 100% 95%;\n  --accent: 271 91% 65%;",
+        "dark": "--text: 269 100% 95%;\n  --background: 269 68% 6%;\n  --primary: 270 95% 75%;\n  --secondary: 273 64% 11%;\n  --accent: 271 91% 65%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#9333ea",
+            "foreground": "#fdf4ff"
+          },
+          "secondary": {
+            "DEFAULT": "#f3e8ff",
+            "foreground": "#1e0a2e"
+          },
+          "accent": {
+            "DEFAULT": "#a855f7",
+            "foreground": "#fdf4ff"
+          },
+          "background": "#fdf4ff",
+          "foreground": "#1e0a2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cabinet Grotesk",
+            "sans-serif"
+          ],
+          "body": [
+            "Satoshi",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P20",
+      "name": "Pastel Dream",
+      "mood": [
+        "suave",
+        "dulce",
+        "delicado",
+        "infantil"
+      ],
+      "industries": [
+        "Guardería",
+        "Ilustración infantil",
+        "Pastelería",
+        "Papelería",
+        "Baby shop"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e2040",
+          "background": "#fef7ff",
+          "primary": "#c084fc",
+          "secondary": "#fae8ff",
+          "accent": "#f0abfc"
+        },
+        "dark": {
+          "text": "#fae8ff",
+          "background": "#1a0e2e",
+          "primary": "#d8b4fe",
+          "secondary": "#2e1a40",
+          "accent": "#e879f9"
+        }
+      },
+      "typography": {
+        "heading": "Quicksand",
+        "body": "Nunito",
+        "mono": "Source Code Pro"
+      },
+      "radius": "24px",
+      "category": "suave",
+      "cssVariables": {
+        "light": "--text: 266 33% 19%;\n  --background: 293 100% 98%;\n  --primary: 270 95% 75%;\n  --secondary: 287 100% 95%;\n  --accent: 291 93% 83%;",
+        "dark": "--text: 287 100% 95%;\n  --background: 263 53% 12%;\n  --primary: 269 97% 85%;\n  --secondary: 272 42% 18%;\n  --accent: 292 91% 73%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#c084fc",
+            "foreground": "#fef7ff"
+          },
+          "secondary": {
+            "DEFAULT": "#fae8ff",
+            "foreground": "#2e2040"
+          },
+          "accent": {
+            "DEFAULT": "#f0abfc",
+            "foreground": "#fef7ff"
+          },
+          "background": "#fef7ff",
+          "foreground": "#2e2040"
+        },
+        "fontFamily": {
+          "heading": [
+            "Quicksand",
+            "sans-serif"
+          ],
+          "body": [
+            "Nunito",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "24px"
+        }
+      }
+    },
+    {
+      "id": "P21",
+      "name": "Bold Red",
+      "mood": [
+        "urgente",
+        "poderoso",
+        "pasional",
+        "impactante"
+      ],
+      "industries": [
+        "Fast food",
+        "Deportes",
+        "Ofertas/Deals",
+        "Emergencias",
+        "Noticias"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a0000",
+          "background": "#fff5f5",
+          "primary": "#dc2626",
+          "secondary": "#fee2e2",
+          "accent": "#ef4444"
+        },
+        "dark": {
+          "text": "#fee2e2",
+          "background": "#1a0505",
+          "primary": "#f87171",
+          "secondary": "#2e0a0a",
+          "accent": "#ef4444"
+        }
+      },
+      "typography": {
+        "heading": "Montserrat",
+        "body": "Open Sans",
+        "mono": "Fira Code"
+      },
+      "radius": "8px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 0 100% 5%;\n  --background: 0 100% 98%;\n  --primary: 0 72% 51%;\n  --secondary: 0 93% 94%;\n  --accent: 0 84% 60%;",
+        "dark": "--text: 0 93% 94%;\n  --background: 0 68% 6%;\n  --primary: 0 91% 71%;\n  --secondary: 0 64% 11%;\n  --accent: 0 84% 60%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#dc2626",
+            "foreground": "#fff5f5"
+          },
+          "secondary": {
+            "DEFAULT": "#fee2e2",
+            "foreground": "#1a0000"
+          },
+          "accent": {
+            "DEFAULT": "#ef4444",
+            "foreground": "#fff5f5"
+          },
+          "background": "#fff5f5",
+          "foreground": "#1a0000"
+        },
+        "fontFamily": {
+          "heading": [
+            "Montserrat",
+            "sans-serif"
+          ],
+          "body": [
+            "Open Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P22",
+      "name": "Royal Burgundy",
+      "mood": [
+        "elegante",
+        "exclusivo",
+        "tradicional",
+        "cálido"
+      ],
+      "industries": [
+        "Vino",
+        "Hotel boutique",
+        "Restaurante gourmet",
+        "Abogados",
+        "Moda clásica"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e0a14",
+          "background": "#fdf2f4",
+          "primary": "#881337",
+          "secondary": "#ffe4e6",
+          "accent": "#be123c"
+        },
+        "dark": {
+          "text": "#ffe4e6",
+          "background": "#1a0610",
+          "primary": "#fb7185",
+          "secondary": "#2e0a14",
+          "accent": "#e11d48"
+        }
+      },
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Libre Baskerville",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "4px",
+      "category": "premium",
+      "cssVariables": {
+        "light": "--text: 343 64% 11%;\n  --background: 349 73% 97%;\n  --primary: 342 75% 30%;\n  --secondary: 356 100% 95%;\n  --accent: 345 83% 41%;",
+        "dark": "--text: 356 100% 95%;\n  --background: 330 63% 6%;\n  --primary: 351 95% 71%;\n  --secondary: 343 64% 11%;\n  --accent: 347 77% 50%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#881337",
+            "foreground": "#fdf2f4"
+          },
+          "secondary": {
+            "DEFAULT": "#ffe4e6",
+            "foreground": "#2e0a14"
+          },
+          "accent": {
+            "DEFAULT": "#be123c",
+            "foreground": "#fdf2f4"
+          },
+          "background": "#fdf2f4",
+          "foreground": "#2e0a14"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cormorant Garamond",
+            "sans-serif"
+          ],
+          "body": [
+            "Libre Baskerville",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P23",
+      "name": "Teal Fresh",
+      "mood": [
+        "fresco",
+        "moderno",
+        "confiable",
+        "limpio"
+      ],
+      "industries": [
+        "Healthtech",
+        "Dentista",
+        "Clínica",
+        "Farmacia",
+        "Nutrición"
+      ],
+      "colors": {
+        "light": {
+          "text": "#042f2e",
+          "background": "#f0fdfa",
+          "primary": "#0d9488",
+          "secondary": "#ccfbf1",
+          "accent": "#14b8a6"
+        },
+        "dark": {
+          "text": "#ccfbf1",
+          "background": "#042f2e",
+          "primary": "#2dd4bf",
+          "secondary": "#0a2520",
+          "accent": "#14b8a6"
+        }
+      },
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "12px",
+      "category": "fresco",
+      "cssVariables": {
+        "light": "--text: 179 84% 10%;\n  --background: 166 76% 97%;\n  --primary: 175 84% 32%;\n  --secondary: 167 85% 89%;\n  --accent: 173 80% 40%;",
+        "dark": "--text: 167 85% 89%;\n  --background: 179 84% 10%;\n  --primary: 172 66% 50%;\n  --secondary: 169 57% 9%;\n  --accent: 173 80% 40%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#0d9488",
+            "foreground": "#f0fdfa"
+          },
+          "secondary": {
+            "DEFAULT": "#ccfbf1",
+            "foreground": "#042f2e"
+          },
+          "accent": {
+            "DEFAULT": "#14b8a6",
+            "foreground": "#f0fdfa"
+          },
+          "background": "#f0fdfa",
+          "foreground": "#042f2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Plus Jakarta Sans",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P24",
+      "name": "Mint Clean",
+      "mood": [
+        "limpio",
+        "higiénico",
+        "fresco",
+        "moderno"
+      ],
+      "industries": [
+        "Limpieza",
+        "Dental",
+        "Cosmética natural",
+        "Farmacia",
+        "Óptica"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a2e20",
+          "background": "#f0fdf4",
+          "primary": "#059669",
+          "secondary": "#d1fae5",
+          "accent": "#34d399"
+        },
+        "dark": {
+          "text": "#d1fae5",
+          "background": "#0a1e14",
+          "primary": "#6ee7b7",
+          "secondary": "#0a2e20",
+          "accent": "#34d399"
+        }
+      },
+      "typography": {
+        "heading": "Outfit",
+        "body": "DM Sans",
+        "mono": "Fira Code"
+      },
+      "radius": "12px",
+      "category": "fresco",
+      "cssVariables": {
+        "light": "--text: 157 64% 11%;\n  --background: 138 76% 97%;\n  --primary: 161 94% 30%;\n  --secondary: 149 80% 90%;\n  --accent: 158 64% 52%;",
+        "dark": "--text: 149 80% 90%;\n  --background: 150 50% 8%;\n  --primary: 156 72% 67%;\n  --secondary: 157 64% 11%;\n  --accent: 158 64% 52%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#059669",
+            "foreground": "#f0fdf4"
+          },
+          "secondary": {
+            "DEFAULT": "#d1fae5",
+            "foreground": "#0a2e20"
+          },
+          "accent": {
+            "DEFAULT": "#34d399",
+            "foreground": "#f0fdf4"
+          },
+          "background": "#f0fdf4",
+          "foreground": "#0a2e20"
+        },
+        "fontFamily": {
+          "heading": [
+            "Outfit",
+            "sans-serif"
+          ],
+          "body": [
+            "DM Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P25",
+      "name": "Sky Clarity",
+      "mood": [
+        "abierto",
+        "accesible",
+        "amigable",
+        "claro"
+      ],
+      "industries": [
+        "Educación online",
+        "Non-profit",
+        "App infantil",
+        "Comunidad",
+        "Plataforma social"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0c1929",
+          "background": "#f0f9ff",
+          "primary": "#0369a1",
+          "secondary": "#e0f2fe",
+          "accent": "#0ea5e9"
+        },
+        "dark": {
+          "text": "#e0f2fe",
+          "background": "#0c1929",
+          "primary": "#38bdf8",
+          "secondary": "#0c2a3e",
+          "accent": "#0ea5e9"
+        }
+      },
+      "typography": {
+        "heading": "Lexend",
+        "body": "Nunito",
+        "mono": "Source Code Pro"
+      },
+      "radius": "16px",
+      "category": "fresco",
+      "cssVariables": {
+        "light": "--text: 213 55% 10%;\n  --background: 204 100% 97%;\n  --primary: 201 96% 32%;\n  --secondary: 204 94% 94%;\n  --accent: 199 89% 48%;",
+        "dark": "--text: 204 94% 94%;\n  --background: 213 55% 10%;\n  --primary: 198 93% 60%;\n  --secondary: 204 68% 15%;\n  --accent: 199 89% 48%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#0369a1",
+            "foreground": "#f0f9ff"
+          },
+          "secondary": {
+            "DEFAULT": "#e0f2fe",
+            "foreground": "#0c1929"
+          },
+          "accent": {
+            "DEFAULT": "#0ea5e9",
+            "foreground": "#f0f9ff"
+          },
+          "background": "#f0f9ff",
+          "foreground": "#0c1929"
+        },
+        "fontFamily": {
+          "heading": [
+            "Lexend",
+            "sans-serif"
+          ],
+          "body": [
+            "Nunito",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P26",
+      "name": "Warm Amber",
+      "mood": [
+        "cálido",
+        "acogedor",
+        "hogar",
+        "confortable"
+      ],
+      "industries": [
+        "Inmobiliaria",
+        "Decoración",
+        "Muebles",
+        "Airbnb",
+        "Café acogedor"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1c0e00",
+          "background": "#fffbeb",
+          "primary": "#b45309",
+          "secondary": "#fef3c7",
+          "accent": "#f59e0b"
+        },
+        "dark": {
+          "text": "#fef3c7",
+          "background": "#1a0e00",
+          "primary": "#fbbf24",
+          "secondary": "#2e1800",
+          "accent": "#f59e0b"
+        }
+      },
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Source Serif 4",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "8px",
+      "category": "cálido",
+      "cssVariables": {
+        "light": "--text: 30 100% 5%;\n  --background: 48 100% 96%;\n  --primary: 26 90% 37%;\n  --secondary: 48 96% 89%;\n  --accent: 38 92% 50%;",
+        "dark": "--text: 48 96% 89%;\n  --background: 32 100% 5%;\n  --primary: 43 96% 56%;\n  --secondary: 31 100% 9%;\n  --accent: 38 92% 50%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#b45309",
+            "foreground": "#fffbeb"
+          },
+          "secondary": {
+            "DEFAULT": "#fef3c7",
+            "foreground": "#1c0e00"
+          },
+          "accent": {
+            "DEFAULT": "#f59e0b",
+            "foreground": "#fffbeb"
+          },
+          "background": "#fffbeb",
+          "foreground": "#1c0e00"
+        },
+        "fontFamily": {
+          "heading": [
+            "Fraunces",
+            "sans-serif"
+          ],
+          "body": [
+            "Source Serif 4",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P27",
+      "name": "Peach Soft",
+      "mood": [
+        "suave",
+        "femenino",
+        "delicado",
+        "cálido"
+      ],
+      "industries": [
+        "Floristería",
+        "Cosmética",
+        "Boda/Eventos",
+        "Café",
+        "Moda femenina"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e1a14",
+          "background": "#fff8f5",
+          "primary": "#c2410c",
+          "secondary": "#fed7aa",
+          "accent": "#fb923c"
+        },
+        "dark": {
+          "text": "#fed7aa",
+          "background": "#1a0e0a",
+          "primary": "#fdba74",
+          "secondary": "#2e1a0e",
+          "accent": "#fb923c"
+        }
+      },
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Lato",
+        "mono": "Courier Prime"
+      },
+      "radius": "16px",
+      "category": "suave",
+      "cssVariables": {
+        "light": "--text: 14 39% 13%;\n  --background: 18 100% 98%;\n  --primary: 17 88% 40%;\n  --secondary: 32 98% 83%;\n  --accent: 27 96% 61%;",
+        "dark": "--text: 32 98% 83%;\n  --background: 15 44% 7%;\n  --primary: 31 97% 72%;\n  --secondary: 23 53% 12%;\n  --accent: 27 96% 61%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#c2410c",
+            "foreground": "#fff8f5"
+          },
+          "secondary": {
+            "DEFAULT": "#fed7aa",
+            "foreground": "#2e1a14"
+          },
+          "accent": {
+            "DEFAULT": "#fb923c",
+            "foreground": "#fff8f5"
+          },
+          "background": "#fff8f5",
+          "foreground": "#2e1a14"
+        },
+        "fontFamily": {
+          "heading": [
+            "Playfair Display",
+            "sans-serif"
+          ],
+          "body": [
+            "Lato",
+            "sans-serif"
+          ],
+          "mono": [
+            "Courier Prime",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P28",
+      "name": "Pure Monochrome",
+      "mood": [
+        "minimalista",
+        "editorial",
+        "artístico",
+        "limpio"
+      ],
+      "industries": [
+        "Revista",
+        "Blog editorial",
+        "Fotografía B&W",
+        "Typography studio",
+        "Arte"
+      ],
+      "colors": {
+        "light": {
+          "text": "#000000",
+          "background": "#ffffff",
+          "primary": "#000000",
+          "secondary": "#f5f5f5",
+          "accent": "#737373"
+        },
+        "dark": {
+          "text": "#ffffff",
+          "background": "#000000",
+          "primary": "#ffffff",
+          "secondary": "#171717",
+          "accent": "#a3a3a3"
+        }
+      },
+      "typography": {
+        "heading": "Newsreader",
+        "body": "Source Serif 4",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "0px",
+      "category": "minimal",
+      "cssVariables": {
+        "light": "--text: 0 0% 0%;\n  --background: 0 0% 100%;\n  --primary: 0 0% 0%;\n  --secondary: 0 0% 96%;\n  --accent: 0 0% 45%;",
+        "dark": "--text: 0 0% 100%;\n  --background: 0 0% 0%;\n  --primary: 0 0% 100%;\n  --secondary: 0 0% 9%;\n  --accent: 0 0% 64%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#000000",
+            "foreground": "#ffffff"
+          },
+          "secondary": {
+            "DEFAULT": "#f5f5f5",
+            "foreground": "#000000"
+          },
+          "accent": {
+            "DEFAULT": "#737373",
+            "foreground": "#ffffff"
+          },
+          "background": "#ffffff",
+          "foreground": "#000000"
+        },
+        "fontFamily": {
+          "heading": [
+            "Newsreader",
+            "sans-serif"
+          ],
+          "body": [
+            "Source Serif 4",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "0px"
+        }
+      }
+    },
+    {
+      "id": "P29",
+      "name": "Warm Gray",
+      "mood": [
+        "neutro",
+        "profesional",
+        "elegante",
+        "discreto"
+      ],
+      "industries": [
+        "Consultoría",
+        "Contabilidad",
+        "Abogados",
+        "Notaría",
+        "Asesoría"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1c1917",
+          "background": "#fafaf9",
+          "primary": "#44403c",
+          "secondary": "#f5f5f4",
+          "accent": "#78716c"
+        },
+        "dark": {
+          "text": "#fafaf9",
+          "background": "#1c1917",
+          "primary": "#d6d3d1",
+          "secondary": "#292524",
+          "accent": "#a8a29e"
+        }
+      },
+      "typography": {
+        "heading": "Merriweather",
+        "body": "Open Sans",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "6px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 24 10% 10%;\n  --background: 60 9% 98%;\n  --primary: 30 6% 25%;\n  --secondary: 60 5% 96%;\n  --accent: 25 5% 45%;",
+        "dark": "--text: 60 9% 98%;\n  --background: 24 10% 10%;\n  --primary: 24 6% 83%;\n  --secondary: 12 6% 15%;\n  --accent: 24 5% 64%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#44403c",
+            "foreground": "#fafaf9"
+          },
+          "secondary": {
+            "DEFAULT": "#f5f5f4",
+            "foreground": "#1c1917"
+          },
+          "accent": {
+            "DEFAULT": "#78716c",
+            "foreground": "#fafaf9"
+          },
+          "background": "#fafaf9",
+          "foreground": "#1c1917"
+        },
+        "fontFamily": {
+          "heading": [
+            "Merriweather",
+            "sans-serif"
+          ],
+          "body": [
+            "Open Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "6px"
+        }
+      }
+    },
+    {
+      "id": "P30",
+      "name": "Cool Zinc",
+      "mood": [
+        "moderno",
+        "limpio",
+        "tech",
+        "preciso"
+      ],
+      "industries": [
+        "Fintech",
+        "Productivity app",
+        "Dashboard",
+        "Analytics",
+        "CRM"
+      ],
+      "colors": {
+        "light": {
+          "text": "#09090b",
+          "background": "#fafafa",
+          "primary": "#27272a",
+          "secondary": "#f4f4f5",
+          "accent": "#52525b"
+        },
+        "dark": {
+          "text": "#fafafa",
+          "background": "#09090b",
+          "primary": "#d4d4d8",
+          "secondary": "#18181b",
+          "accent": "#71717a"
+        }
+      },
+      "typography": {
+        "heading": "Inter",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "8px",
+      "category": "tech",
+      "cssVariables": {
+        "light": "--text: 240 10% 4%;\n  --background: 0 0% 98%;\n  --primary: 240 4% 16%;\n  --secondary: 240 5% 96%;\n  --accent: 240 5% 34%;",
+        "dark": "--text: 0 0% 98%;\n  --background: 240 10% 4%;\n  --primary: 240 5% 84%;\n  --secondary: 240 6% 10%;\n  --accent: 240 4% 46%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#27272a",
+            "foreground": "#fafafa"
+          },
+          "secondary": {
+            "DEFAULT": "#f4f4f5",
+            "foreground": "#09090b"
+          },
+          "accent": {
+            "DEFAULT": "#52525b",
+            "foreground": "#fafafa"
+          },
+          "background": "#fafafa",
+          "foreground": "#09090b"
+        },
+        "fontFamily": {
+          "heading": [
+            "Inter",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P31",
+      "name": "Aurora Gradient",
+      "mood": [
+        "futurista",
+        "mágico",
+        "AI",
+        "innovador"
+      ],
+      "industries": [
+        "AI/ML",
+        "Crypto",
+        "Metaverso",
+        "Music streaming",
+        "Creative tools"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0f0720",
+          "background": "#fafaff",
+          "primary": "#7c3aed",
+          "secondary": "#ede9fe",
+          "accent": "#06b6d4"
+        },
+        "dark": {
+          "text": "#ede9fe",
+          "background": "#0f0720",
+          "primary": "#a78bfa",
+          "secondary": "#1e1040",
+          "accent": "#22d3ee"
+        }
+      },
+      "gradient": {
+        "from": "#7c3aed",
+        "via": "#ec4899",
+        "to": "#06b6d4"
+      },
+      "typography": {
+        "heading": "Space Grotesk",
+        "body": "Inter",
+        "mono": "Fira Code"
+      },
+      "radius": "16px",
+      "category": "tech",
+      "cssVariables": {
+        "light": "--text: 259 64% 8%;\n  --background: 240 100% 99%;\n  --primary: 262 83% 58%;\n  --secondary: 251 91% 95%;\n  --accent: 189 94% 43%;",
+        "dark": "--text: 251 91% 95%;\n  --background: 259 64% 8%;\n  --primary: 255 92% 76%;\n  --secondary: 258 60% 16%;\n  --accent: 188 86% 53%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#7c3aed",
+            "foreground": "#fafaff"
+          },
+          "secondary": {
+            "DEFAULT": "#ede9fe",
+            "foreground": "#0f0720"
+          },
+          "accent": {
+            "DEFAULT": "#06b6d4",
+            "foreground": "#fafaff"
+          },
+          "background": "#fafaff",
+          "foreground": "#0f0720"
+        },
+        "fontFamily": {
+          "heading": [
+            "Space Grotesk",
+            "sans-serif"
+          ],
+          "body": [
+            "Inter",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "16px"
+        }
+      }
+    },
+    {
+      "id": "P32",
+      "name": "Sunset Glow",
+      "mood": [
+        "cálido",
+        "inspirador",
+        "creativo",
+        "energético"
+      ],
+      "industries": [
+        "Travel",
+        "Festival",
+        "Lifestyle blog",
+        "Fotografía",
+        "Coaching"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a0a00",
+          "background": "#fffaf5",
+          "primary": "#ea580c",
+          "secondary": "#fff1e6",
+          "accent": "#e11d48"
+        },
+        "dark": {
+          "text": "#fff1e6",
+          "background": "#1a0a00",
+          "primary": "#fb923c",
+          "secondary": "#2e1400",
+          "accent": "#fb7185"
+        }
+      },
+      "gradient": {
+        "from": "#f59e0b",
+        "via": "#ea580c",
+        "to": "#e11d48"
+      },
+      "typography": {
+        "heading": "Sora",
+        "body": "Outfit",
+        "mono": "Source Code Pro"
+      },
+      "radius": "12px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 23 100% 5%;\n  --background: 30 100% 98%;\n  --primary: 21 90% 48%;\n  --secondary: 26 100% 95%;\n  --accent: 347 77% 50%;",
+        "dark": "--text: 26 100% 95%;\n  --background: 23 100% 5%;\n  --primary: 27 96% 61%;\n  --secondary: 26 100% 9%;\n  --accent: 351 95% 71%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#ea580c",
+            "foreground": "#fffaf5"
+          },
+          "secondary": {
+            "DEFAULT": "#fff1e6",
+            "foreground": "#1a0a00"
+          },
+          "accent": {
+            "DEFAULT": "#e11d48",
+            "foreground": "#fffaf5"
+          },
+          "background": "#fffaf5",
+          "foreground": "#1a0a00"
+        },
+        "fontFamily": {
+          "heading": [
+            "Sora",
+            "sans-serif"
+          ],
+          "body": [
+            "Outfit",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P33",
+      "name": "Medical Clean",
+      "mood": [
+        "limpio",
+        "confiable",
+        "profesional",
+        "salud"
+      ],
+      "industries": [
+        "Hospital",
+        "Clínica",
+        "Dentista",
+        "Fisioterapia",
+        "Laboratorio"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a2540",
+          "background": "#f0f8ff",
+          "primary": "#0077b6",
+          "secondary": "#caf0f8",
+          "accent": "#00b4d8"
+        },
+        "dark": {
+          "text": "#caf0f8",
+          "background": "#0a1929",
+          "primary": "#48cae4",
+          "secondary": "#023e58",
+          "accent": "#00b4d8"
+        }
+      },
+      "typography": {
+        "heading": "Plus Jakarta Sans",
+        "body": "DM Sans",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "12px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 210 73% 15%;\n  --background: 208 100% 97%;\n  --primary: 201 100% 36%;\n  --secondary: 190 77% 88%;\n  --accent: 190 100% 42%;",
+        "dark": "--text: 190 77% 88%;\n  --background: 211 61% 10%;\n  --primary: 190 74% 59%;\n  --secondary: 198 96% 18%;\n  --accent: 190 100% 42%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#0077b6",
+            "foreground": "#f0f8ff"
+          },
+          "secondary": {
+            "DEFAULT": "#caf0f8",
+            "foreground": "#0a2540"
+          },
+          "accent": {
+            "DEFAULT": "#00b4d8",
+            "foreground": "#f0f8ff"
+          },
+          "background": "#f0f8ff",
+          "foreground": "#0a2540"
+        },
+        "fontFamily": {
+          "heading": [
+            "Plus Jakarta Sans",
+            "sans-serif"
+          ],
+          "body": [
+            "DM Sans",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P34",
+      "name": "Legal Classic",
+      "mood": [
+        "serio",
+        "respetable",
+        "tradicional",
+        "estable"
+      ],
+      "industries": [
+        "Bufete abogados",
+        "Notaría",
+        "Tribunal",
+        "Asesoría fiscal",
+        "Gestora"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a1a2e",
+          "background": "#f8f7f4",
+          "primary": "#2c2c54",
+          "secondary": "#e8e6e0",
+          "accent": "#706f6c"
+        },
+        "dark": {
+          "text": "#e8e6e0",
+          "background": "#12121e",
+          "primary": "#aeaeb2",
+          "secondary": "#2c2c40",
+          "accent": "#8e8e93"
+        }
+      },
+      "typography": {
+        "heading": "Libre Baskerville",
+        "body": "Crimson Pro",
+        "mono": "Courier Prime"
+      },
+      "radius": "4px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 240 28% 14%;\n  --background: 45 22% 96%;\n  --primary: 240 31% 25%;\n  --secondary: 45 15% 89%;\n  --accent: 45 2% 43%;",
+        "dark": "--text: 45 15% 89%;\n  --background: 240 25% 9%;\n  --primary: 240 3% 69%;\n  --secondary: 240 19% 21%;\n  --accent: 240 2% 57%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#2c2c54",
+            "foreground": "#f8f7f4"
+          },
+          "secondary": {
+            "DEFAULT": "#e8e6e0",
+            "foreground": "#1a1a2e"
+          },
+          "accent": {
+            "DEFAULT": "#706f6c",
+            "foreground": "#f8f7f4"
+          },
+          "background": "#f8f7f4",
+          "foreground": "#1a1a2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Libre Baskerville",
+            "sans-serif"
+          ],
+          "body": [
+            "Crimson Pro",
+            "sans-serif"
+          ],
+          "mono": [
+            "Courier Prime",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P35",
+      "name": "Restaurant Warm",
+      "mood": [
+        "apetitoso",
+        "cálido",
+        "acogedor",
+        "gastronómico"
+      ],
+      "industries": [
+        "Restaurante",
+        "Catering",
+        "Food truck",
+        "Pizzería",
+        "Taberna"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e0e00",
+          "background": "#fef9f2",
+          "primary": "#9a3412",
+          "secondary": "#fed7aa",
+          "accent": "#c2410c"
+        },
+        "dark": {
+          "text": "#fed7aa",
+          "background": "#1a0800",
+          "primary": "#fb923c",
+          "secondary": "#3b1106",
+          "accent": "#ea580c"
+        }
+      },
+      "typography": {
+        "heading": "Fraunces",
+        "body": "Karla",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "8px",
+      "category": "cálido",
+      "cssVariables": {
+        "light": "--text: 18 100% 9%;\n  --background: 35 86% 97%;\n  --primary: 15 79% 34%;\n  --secondary: 32 98% 83%;\n  --accent: 17 88% 40%;",
+        "dark": "--text: 32 98% 83%;\n  --background: 18 100% 5%;\n  --primary: 27 96% 61%;\n  --secondary: 12 82% 13%;\n  --accent: 21 90% 48%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#9a3412",
+            "foreground": "#fef9f2"
+          },
+          "secondary": {
+            "DEFAULT": "#fed7aa",
+            "foreground": "#2e0e00"
+          },
+          "accent": {
+            "DEFAULT": "#c2410c",
+            "foreground": "#fef9f2"
+          },
+          "background": "#fef9f2",
+          "foreground": "#2e0e00"
+        },
+        "fontFamily": {
+          "heading": [
+            "Fraunces",
+            "sans-serif"
+          ],
+          "body": [
+            "Karla",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "8px"
+        }
+      }
+    },
+    {
+      "id": "P36",
+      "name": "Education Bright",
+      "mood": [
+        "accesible",
+        "amigable",
+        "educativo",
+        "claro"
+      ],
+      "industries": [
+        "Colegio",
+        "Academia",
+        "E-learning",
+        "Biblioteca",
+        "Centro formación"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0f172a",
+          "background": "#f8fafc",
+          "primary": "#1d4ed8",
+          "secondary": "#dbeafe",
+          "accent": "#f59e0b"
+        },
+        "dark": {
+          "text": "#dbeafe",
+          "background": "#0f172a",
+          "primary": "#60a5fa",
+          "secondary": "#1e293b",
+          "accent": "#fbbf24"
+        }
+      },
+      "typography": {
+        "heading": "Lexend",
+        "body": "Nunito",
+        "mono": "Source Code Pro"
+      },
+      "radius": "12px",
+      "category": "fresco",
+      "cssVariables": {
+        "light": "--text: 222 47% 11%;\n  --background: 210 40% 98%;\n  --primary: 224 76% 48%;\n  --secondary: 214 95% 93%;\n  --accent: 38 92% 50%;",
+        "dark": "--text: 214 95% 93%;\n  --background: 222 47% 11%;\n  --primary: 213 94% 68%;\n  --secondary: 217 33% 17%;\n  --accent: 43 96% 56%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#1d4ed8",
+            "foreground": "#f8fafc"
+          },
+          "secondary": {
+            "DEFAULT": "#dbeafe",
+            "foreground": "#0f172a"
+          },
+          "accent": {
+            "DEFAULT": "#f59e0b",
+            "foreground": "#f8fafc"
+          },
+          "background": "#f8fafc",
+          "foreground": "#0f172a"
+        },
+        "fontFamily": {
+          "heading": [
+            "Lexend",
+            "sans-serif"
+          ],
+          "body": [
+            "Nunito",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "12px"
+        }
+      }
+    },
+    {
+      "id": "P37",
+      "name": "Real Estate",
+      "mood": [
+        "confiable",
+        "premium",
+        "estable",
+        "aspiracional"
+      ],
+      "industries": [
+        "Inmobiliaria",
+        "Constructora",
+        "Promotora",
+        "Arquitecto",
+        "Home staging"
+      ],
+      "colors": {
+        "light": {
+          "text": "#1a1a2e",
+          "background": "#f9f9f6",
+          "primary": "#1e3a5f",
+          "secondary": "#dce5f0",
+          "accent": "#c7a95c"
+        },
+        "dark": {
+          "text": "#dce5f0",
+          "background": "#0e1420",
+          "primary": "#6b9dc2",
+          "secondary": "#1a2940",
+          "accent": "#d4b96a"
+        }
+      },
+      "typography": {
+        "heading": "Cormorant Garamond",
+        "body": "Raleway",
+        "mono": "Fira Code"
+      },
+      "radius": "4px",
+      "category": "premium",
+      "cssVariables": {
+        "light": "--text: 240 28% 14%;\n  --background: 60 20% 97%;\n  --primary: 214 52% 25%;\n  --secondary: 213 40% 90%;\n  --accent: 43 49% 57%;",
+        "dark": "--text: 213 40% 90%;\n  --background: 220 39% 9%;\n  --primary: 206 42% 59%;\n  --secondary: 216 42% 18%;\n  --accent: 45 55% 62%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#1e3a5f",
+            "foreground": "#f9f9f6"
+          },
+          "secondary": {
+            "DEFAULT": "#dce5f0",
+            "foreground": "#1a1a2e"
+          },
+          "accent": {
+            "DEFAULT": "#c7a95c",
+            "foreground": "#f9f9f6"
+          },
+          "background": "#f9f9f6",
+          "foreground": "#1a1a2e"
+        },
+        "fontFamily": {
+          "heading": [
+            "Cormorant Garamond",
+            "sans-serif"
+          ],
+          "body": [
+            "Raleway",
+            "sans-serif"
+          ],
+          "mono": [
+            "Fira Code",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P38",
+      "name": "Gym Power",
+      "mood": [
+        "poderoso",
+        "motivador",
+        "energético",
+        "fuerte"
+      ],
+      "industries": [
+        "Gimnasio",
+        "CrossFit",
+        "MMA",
+        "Personal trainer",
+        "Suplementos"
+      ],
+      "colors": {
+        "light": {
+          "text": "#0a0a0a",
+          "background": "#fafafa",
+          "primary": "#dc2626",
+          "secondary": "#fef2f2",
+          "accent": "#171717"
+        },
+        "dark": {
+          "text": "#fafafa",
+          "background": "#0a0a0a",
+          "primary": "#ef4444",
+          "secondary": "#1c1917",
+          "accent": "#fbbf24"
+        }
+      },
+      "typography": {
+        "heading": "Bebas Neue",
+        "body": "Barlow",
+        "mono": "JetBrains Mono"
+      },
+      "radius": "4px",
+      "category": "energético",
+      "cssVariables": {
+        "light": "--text: 0 0% 4%;\n  --background: 0 0% 98%;\n  --primary: 0 72% 51%;\n  --secondary: 0 86% 97%;\n  --accent: 0 0% 9%;",
+        "dark": "--text: 0 0% 98%;\n  --background: 0 0% 4%;\n  --primary: 0 84% 60%;\n  --secondary: 24 10% 10%;\n  --accent: 43 96% 56%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#dc2626",
+            "foreground": "#fafafa"
+          },
+          "secondary": {
+            "DEFAULT": "#fef2f2",
+            "foreground": "#0a0a0a"
+          },
+          "accent": {
+            "DEFAULT": "#171717",
+            "foreground": "#fafafa"
+          },
+          "background": "#fafafa",
+          "foreground": "#0a0a0a"
+        },
+        "fontFamily": {
+          "heading": [
+            "Bebas Neue",
+            "sans-serif"
+          ],
+          "body": [
+            "Barlow",
+            "sans-serif"
+          ],
+          "mono": [
+            "JetBrains Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    },
+    {
+      "id": "P39",
+      "name": "Beauty Blush",
+      "mood": [
+        "femenino",
+        "elegante",
+        "delicado",
+        "premium"
+      ],
+      "industries": [
+        "Salón belleza",
+        "Peluquería",
+        "Estética",
+        "Nail art",
+        "Cosmética"
+      ],
+      "colors": {
+        "light": {
+          "text": "#2e1a20",
+          "background": "#fdf2f8",
+          "primary": "#be185d",
+          "secondary": "#fce7f3",
+          "accent": "#f9a8d4"
+        },
+        "dark": {
+          "text": "#fce7f3",
+          "background": "#1a0612",
+          "primary": "#f472b6",
+          "secondary": "#2e0a1e",
+          "accent": "#ec4899"
+        }
+      },
+      "typography": {
+        "heading": "Playfair Display",
+        "body": "Lato",
+        "mono": "Source Code Pro"
+      },
+      "radius": "20px",
+      "category": "suave",
+      "cssVariables": {
+        "light": "--text: 342 28% 14%;\n  --background: 327 73% 97%;\n  --primary: 335 78% 42%;\n  --secondary: 326 78% 95%;\n  --accent: 327 87% 82%;",
+        "dark": "--text: 326 78% 95%;\n  --background: 324 63% 6%;\n  --primary: 329 86% 70%;\n  --secondary: 327 64% 11%;\n  --accent: 330 81% 60%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#be185d",
+            "foreground": "#fdf2f8"
+          },
+          "secondary": {
+            "DEFAULT": "#fce7f3",
+            "foreground": "#2e1a20"
+          },
+          "accent": {
+            "DEFAULT": "#f9a8d4",
+            "foreground": "#fdf2f8"
+          },
+          "background": "#fdf2f8",
+          "foreground": "#2e1a20"
+        },
+        "fontFamily": {
+          "heading": [
+            "Playfair Display",
+            "sans-serif"
+          ],
+          "body": [
+            "Lato",
+            "sans-serif"
+          ],
+          "mono": [
+            "Source Code Pro",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "20px"
+        }
+      }
+    },
+    {
+      "id": "P40",
+      "name": "Auto Mechanic",
+      "mood": [
+        "industrial",
+        "fuerte",
+        "práctico",
+        "fiable"
+      ],
+      "industries": [
+        "Taller mecánico",
+        "Automoción",
+        "Ferretería",
+        "Construcción",
+        "Fontanería"
+      ],
+      "colors": {
+        "light": {
+          "text": "#111827",
+          "background": "#f9fafb",
+          "primary": "#1f2937",
+          "secondary": "#e5e7eb",
+          "accent": "#f59e0b"
+        },
+        "dark": {
+          "text": "#e5e7eb",
+          "background": "#111827",
+          "primary": "#d1d5db",
+          "secondary": "#1f2937",
+          "accent": "#fbbf24"
+        }
+      },
+      "typography": {
+        "heading": "Oswald",
+        "body": "Roboto",
+        "mono": "IBM Plex Mono"
+      },
+      "radius": "4px",
+      "category": "profesional",
+      "cssVariables": {
+        "light": "--text: 221 39% 11%;\n  --background: 210 20% 98%;\n  --primary: 215 28% 17%;\n  --secondary: 220 13% 91%;\n  --accent: 38 92% 50%;",
+        "dark": "--text: 220 13% 91%;\n  --background: 221 39% 11%;\n  --primary: 216 12% 84%;\n  --secondary: 215 28% 17%;\n  --accent: 43 96% 56%;"
+      },
+      "tailwindConfig": {
+        "colors": {
+          "primary": {
+            "DEFAULT": "#1f2937",
+            "foreground": "#f9fafb"
+          },
+          "secondary": {
+            "DEFAULT": "#e5e7eb",
+            "foreground": "#111827"
+          },
+          "accent": {
+            "DEFAULT": "#f59e0b",
+            "foreground": "#f9fafb"
+          },
+          "background": "#f9fafb",
+          "foreground": "#111827"
+        },
+        "fontFamily": {
+          "heading": [
+            "Oswald",
+            "sans-serif"
+          ],
+          "body": [
+            "Roboto",
+            "sans-serif"
+          ],
+          "mono": [
+            "IBM Plex Mono",
+            "monospace"
+          ]
+        },
+        "borderRadius": {
+          "DEFAULT": "4px"
+        }
+      }
+    }
+  ]
+}

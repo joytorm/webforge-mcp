@@ -1,0 +1,962 @@
+[
+  {
+    "id": "P01",
+    "name": "Corporate Blue",
+    "mood": [
+      "profesional",
+      "confianza",
+      "corporativo",
+      "serio"
+    ],
+    "industries": [
+      "Fintech",
+      "SaaS B2B",
+      "Consultoría",
+      "Legal",
+      "Seguros"
+    ],
+    "category": "profesional",
+    "primaryLight": "#1e40af",
+    "primaryDark": "#60a5fa",
+    "accentLight": "#3b82f6",
+    "heading": "Inter",
+    "body": "Inter",
+    "radius": "8px"
+  },
+  {
+    "id": "P02",
+    "name": "Slate Professional",
+    "mood": [
+      "elegante",
+      "neutro",
+      "sofisticado",
+      "minimalista"
+    ],
+    "industries": [
+      "Agencia",
+      "Portfolio",
+      "Arquitectura",
+      "Diseño",
+      "Moda"
+    ],
+    "category": "profesional",
+    "primaryLight": "#334155",
+    "primaryDark": "#94a3b8",
+    "accentLight": "#475569",
+    "heading": "Plus Jakarta Sans",
+    "body": "Inter",
+    "radius": "6px"
+  },
+  {
+    "id": "P03",
+    "name": "Navy Trust",
+    "mood": [
+      "confianza",
+      "autoridad",
+      "estable",
+      "institucional"
+    ],
+    "industries": [
+      "Banca",
+      "Gobierno",
+      "Educación",
+      "Salud",
+      "Inmobiliaria"
+    ],
+    "category": "profesional",
+    "primaryLight": "#1e3a5f",
+    "primaryDark": "#5b9bd5",
+    "accentLight": "#2563eb",
+    "heading": "Merriweather",
+    "body": "Source Sans 3",
+    "radius": "8px"
+  },
+  {
+    "id": "P04",
+    "name": "Indigo SaaS",
+    "mood": [
+      "moderno",
+      "tech",
+      "innovador",
+      "limpio"
+    ],
+    "industries": [
+      "SaaS",
+      "Startup Tech",
+      "AI/ML",
+      "DevTools",
+      "Cloud"
+    ],
+    "category": "tech",
+    "primaryLight": "#4f46e5",
+    "primaryDark": "#818cf8",
+    "accentLight": "#6366f1",
+    "heading": "Inter",
+    "body": "Inter",
+    "radius": "12px"
+  },
+  {
+    "id": "P05",
+    "name": "Deep Violet",
+    "mood": [
+      "premium",
+      "creativo",
+      "exclusivo",
+      "lujoso"
+    ],
+    "industries": [
+      "Fintech Premium",
+      "Crypto",
+      "Eventos VIP",
+      "Entretenimiento",
+      "Gaming"
+    ],
+    "category": "premium",
+    "primaryLight": "#7c3aed",
+    "primaryDark": "#a78bfa",
+    "accentLight": "#a78bfa",
+    "heading": "Space Grotesk",
+    "body": "DM Sans",
+    "radius": "12px"
+  },
+  {
+    "id": "P06",
+    "name": "Forest Green",
+    "mood": [
+      "natural",
+      "orgánico",
+      "sostenible",
+      "fresco"
+    ],
+    "industries": [
+      "Eco-friendly",
+      "Alimentación orgánica",
+      "Yoga/Wellness",
+      "Jardinería",
+      "Turismo rural"
+    ],
+    "category": "natural",
+    "primaryLight": "#166534",
+    "primaryDark": "#4ade80",
+    "accentLight": "#22c55e",
+    "heading": "DM Serif Display",
+    "body": "Nunito",
+    "radius": "8px"
+  },
+  {
+    "id": "P07",
+    "name": "Sage Calm",
+    "mood": [
+      "calmado",
+      "zen",
+      "equilibrado",
+      "suave"
+    ],
+    "industries": [
+      "Spa",
+      "Meditación",
+      "Terapia",
+      "Herboristería",
+      "Wellness"
+    ],
+    "category": "natural",
+    "primaryLight": "#5f7c5f",
+    "primaryDark": "#8fbc8f",
+    "accentLight": "#7da07d",
+    "heading": "Playfair Display",
+    "body": "Lora",
+    "radius": "16px"
+  },
+  {
+    "id": "P08",
+    "name": "Earth Tone",
+    "mood": [
+      "cálido",
+      "rústico",
+      "artesanal",
+      "acogedor"
+    ],
+    "industries": [
+      "Café",
+      "Panadería",
+      "Restaurante",
+      "Cerámica",
+      "Muebles artesanales"
+    ],
+    "category": "cálido",
+    "primaryLight": "#92400e",
+    "primaryDark": "#fbbf24",
+    "accentLight": "#d97706",
+    "heading": "Fraunces",
+    "body": "Outfit",
+    "radius": "8px"
+  },
+  {
+    "id": "P09",
+    "name": "Terracotta",
+    "mood": [
+      "mediterráneo",
+      "artesanal",
+      "auténtico",
+      "cálido"
+    ],
+    "industries": [
+      "Alfarería",
+      "Vinos",
+      "Restaurante mediterráneo",
+      "Decoración",
+      "Turismo"
+    ],
+    "category": "cálido",
+    "primaryLight": "#c2410c",
+    "primaryDark": "#fb923c",
+    "accentLight": "#ea580c",
+    "heading": "Cormorant Garamond",
+    "body": "Karla",
+    "radius": "4px"
+  },
+  {
+    "id": "P10",
+    "name": "Ocean Breeze",
+    "mood": [
+      "fresco",
+      "relajado",
+      "costero",
+      "limpio"
+    ],
+    "industries": [
+      "Beach resort",
+      "Surf shop",
+      "Marisquería",
+      "Náutica",
+      "Turismo costa"
+    ],
+    "category": "fresco",
+    "primaryLight": "#0284c7",
+    "primaryDark": "#38bdf8",
+    "accentLight": "#06b6d4",
+    "heading": "Outfit",
+    "body": "Inter",
+    "radius": "12px"
+  },
+  {
+    "id": "P11",
+    "name": "Sunrise Energy",
+    "mood": [
+      "energético",
+      "optimista",
+      "joven",
+      "dinámico"
+    ],
+    "industries": [
+      "Fitness",
+      "Startup",
+      "Delivery",
+      "App móvil",
+      "Eventos"
+    ],
+    "category": "energético",
+    "primaryLight": "#ea580c",
+    "primaryDark": "#fb923c",
+    "accentLight": "#f59e0b",
+    "heading": "Sora",
+    "body": "DM Sans",
+    "radius": "16px"
+  },
+  {
+    "id": "P12",
+    "name": "Electric Coral",
+    "mood": [
+      "vibrante",
+      "audaz",
+      "moderno",
+      "llamativo"
+    ],
+    "industries": [
+      "Moda joven",
+      "Música",
+      "Club nocturno",
+      "Streetwear",
+      "Redes sociales"
+    ],
+    "category": "energético",
+    "primaryLight": "#e11d48",
+    "primaryDark": "#fb7185",
+    "accentLight": "#fb7185",
+    "heading": "Space Grotesk",
+    "body": "Inter",
+    "radius": "16px"
+  },
+  {
+    "id": "P13",
+    "name": "Neon Lime",
+    "mood": [
+      "joven",
+      "deportivo",
+      "tech",
+      "fresco"
+    ],
+    "industries": [
+      "Deportes",
+      "Esports",
+      "Bebidas energéticas",
+      "Tech startup",
+      "Fitness app"
+    ],
+    "category": "energético",
+    "primaryLight": "#65a30d",
+    "primaryDark": "#a3e635",
+    "accentLight": "#84cc16",
+    "heading": "Lexend",
+    "body": "Inter",
+    "radius": "12px"
+  },
+  {
+    "id": "P14",
+    "name": "Hot Pink",
+    "mood": [
+      "divertido",
+      "femenino",
+      "atrevido",
+      "pop"
+    ],
+    "industries": [
+      "Belleza",
+      "Moda",
+      "Dulcería",
+      "Influencer",
+      "Lifestyle"
+    ],
+    "category": "energético",
+    "primaryLight": "#db2777",
+    "primaryDark": "#f472b6",
+    "accentLight": "#ec4899",
+    "heading": "Poppins",
+    "body": "Nunito",
+    "radius": "20px"
+  },
+  {
+    "id": "P15",
+    "name": "Golden Luxury",
+    "mood": [
+      "lujoso",
+      "exclusivo",
+      "premium",
+      "sofisticado"
+    ],
+    "industries": [
+      "Joyería",
+      "Relojería",
+      "Hotel 5*",
+      "Inmobiliaria lujo",
+      "Moda alta gama"
+    ],
+    "category": "premium",
+    "primaryLight": "#92700c",
+    "primaryDark": "#eab308",
+    "accentLight": "#ca8a04",
+    "heading": "Cormorant Garamond",
+    "body": "EB Garamond",
+    "radius": "2px"
+  },
+  {
+    "id": "P16",
+    "name": "Midnight Mono",
+    "mood": [
+      "oscuro",
+      "minimalista",
+      "editorial",
+      "serio"
+    ],
+    "industries": [
+      "Fotografía",
+      "Portfolio",
+      "Arquitectura",
+      "Galería arte",
+      "Estudio diseño"
+    ],
+    "category": "minimal",
+    "primaryLight": "#171717",
+    "primaryDark": "#e5e5e5",
+    "accentLight": "#404040",
+    "heading": "Playfair Display",
+    "body": "Inter",
+    "radius": "0px"
+  },
+  {
+    "id": "P17",
+    "name": "Dark Elegance",
+    "mood": [
+      "elegante",
+      "nocturno",
+      "premium",
+      "sofisticado"
+    ],
+    "industries": [
+      "Bar cocktails",
+      "Club",
+      "Cine",
+      "Música",
+      "Automotive"
+    ],
+    "category": "premium",
+    "primaryLight": "#16213e",
+    "primaryDark": "#e94560",
+    "accentLight": "#0f3460",
+    "heading": "Cinzel",
+    "body": "Raleway",
+    "radius": "4px"
+  },
+  {
+    "id": "P18",
+    "name": "Carbon Tech",
+    "mood": [
+      "tech",
+      "futurista",
+      "oscuro",
+      "potente"
+    ],
+    "industries": [
+      "Cybersecurity",
+      "DevTools",
+      "Gaming",
+      "Hardware",
+      "AI"
+    ],
+    "category": "tech",
+    "primaryLight": "#18181b",
+    "primaryDark": "#22d3ee",
+    "accentLight": "#22d3ee",
+    "heading": "Space Grotesk",
+    "body": "IBM Plex Sans",
+    "radius": "8px"
+  },
+  {
+    "id": "P19",
+    "name": "Creative Purple",
+    "mood": [
+      "creativo",
+      "imaginativo",
+      "artístico",
+      "inspirador"
+    ],
+    "industries": [
+      "Agencia creativa",
+      "Estudio diseño",
+      "Ilustración",
+      "Branding",
+      "Fotografía"
+    ],
+    "category": "creativo",
+    "primaryLight": "#9333ea",
+    "primaryDark": "#c084fc",
+    "accentLight": "#a855f7",
+    "heading": "Cabinet Grotesk",
+    "body": "Satoshi",
+    "radius": "16px"
+  },
+  {
+    "id": "P20",
+    "name": "Pastel Dream",
+    "mood": [
+      "suave",
+      "dulce",
+      "delicado",
+      "infantil"
+    ],
+    "industries": [
+      "Guardería",
+      "Ilustración infantil",
+      "Pastelería",
+      "Papelería",
+      "Baby shop"
+    ],
+    "category": "suave",
+    "primaryLight": "#c084fc",
+    "primaryDark": "#d8b4fe",
+    "accentLight": "#f0abfc",
+    "heading": "Quicksand",
+    "body": "Nunito",
+    "radius": "24px"
+  },
+  {
+    "id": "P21",
+    "name": "Bold Red",
+    "mood": [
+      "urgente",
+      "poderoso",
+      "pasional",
+      "impactante"
+    ],
+    "industries": [
+      "Fast food",
+      "Deportes",
+      "Ofertas/Deals",
+      "Emergencias",
+      "Noticias"
+    ],
+    "category": "energético",
+    "primaryLight": "#dc2626",
+    "primaryDark": "#f87171",
+    "accentLight": "#ef4444",
+    "heading": "Montserrat",
+    "body": "Open Sans",
+    "radius": "8px"
+  },
+  {
+    "id": "P22",
+    "name": "Royal Burgundy",
+    "mood": [
+      "elegante",
+      "exclusivo",
+      "tradicional",
+      "cálido"
+    ],
+    "industries": [
+      "Vino",
+      "Hotel boutique",
+      "Restaurante gourmet",
+      "Abogados",
+      "Moda clásica"
+    ],
+    "category": "premium",
+    "primaryLight": "#881337",
+    "primaryDark": "#fb7185",
+    "accentLight": "#be123c",
+    "heading": "Cormorant Garamond",
+    "body": "Libre Baskerville",
+    "radius": "4px"
+  },
+  {
+    "id": "P23",
+    "name": "Teal Fresh",
+    "mood": [
+      "fresco",
+      "moderno",
+      "confiable",
+      "limpio"
+    ],
+    "industries": [
+      "Healthtech",
+      "Dentista",
+      "Clínica",
+      "Farmacia",
+      "Nutrición"
+    ],
+    "category": "fresco",
+    "primaryLight": "#0d9488",
+    "primaryDark": "#2dd4bf",
+    "accentLight": "#14b8a6",
+    "heading": "Plus Jakarta Sans",
+    "body": "Inter",
+    "radius": "12px"
+  },
+  {
+    "id": "P24",
+    "name": "Mint Clean",
+    "mood": [
+      "limpio",
+      "higiénico",
+      "fresco",
+      "moderno"
+    ],
+    "industries": [
+      "Limpieza",
+      "Dental",
+      "Cosmética natural",
+      "Farmacia",
+      "Óptica"
+    ],
+    "category": "fresco",
+    "primaryLight": "#059669",
+    "primaryDark": "#6ee7b7",
+    "accentLight": "#34d399",
+    "heading": "Outfit",
+    "body": "DM Sans",
+    "radius": "12px"
+  },
+  {
+    "id": "P25",
+    "name": "Sky Clarity",
+    "mood": [
+      "abierto",
+      "accesible",
+      "amigable",
+      "claro"
+    ],
+    "industries": [
+      "Educación online",
+      "Non-profit",
+      "App infantil",
+      "Comunidad",
+      "Plataforma social"
+    ],
+    "category": "fresco",
+    "primaryLight": "#0369a1",
+    "primaryDark": "#38bdf8",
+    "accentLight": "#0ea5e9",
+    "heading": "Lexend",
+    "body": "Nunito",
+    "radius": "16px"
+  },
+  {
+    "id": "P26",
+    "name": "Warm Amber",
+    "mood": [
+      "cálido",
+      "acogedor",
+      "hogar",
+      "confortable"
+    ],
+    "industries": [
+      "Inmobiliaria",
+      "Decoración",
+      "Muebles",
+      "Airbnb",
+      "Café acogedor"
+    ],
+    "category": "cálido",
+    "primaryLight": "#b45309",
+    "primaryDark": "#fbbf24",
+    "accentLight": "#f59e0b",
+    "heading": "Fraunces",
+    "body": "Source Serif 4",
+    "radius": "8px"
+  },
+  {
+    "id": "P27",
+    "name": "Peach Soft",
+    "mood": [
+      "suave",
+      "femenino",
+      "delicado",
+      "cálido"
+    ],
+    "industries": [
+      "Floristería",
+      "Cosmética",
+      "Boda/Eventos",
+      "Café",
+      "Moda femenina"
+    ],
+    "category": "suave",
+    "primaryLight": "#c2410c",
+    "primaryDark": "#fdba74",
+    "accentLight": "#fb923c",
+    "heading": "Playfair Display",
+    "body": "Lato",
+    "radius": "16px"
+  },
+  {
+    "id": "P28",
+    "name": "Pure Monochrome",
+    "mood": [
+      "minimalista",
+      "editorial",
+      "artístico",
+      "limpio"
+    ],
+    "industries": [
+      "Revista",
+      "Blog editorial",
+      "Fotografía B&W",
+      "Typography studio",
+      "Arte"
+    ],
+    "category": "minimal",
+    "primaryLight": "#000000",
+    "primaryDark": "#ffffff",
+    "accentLight": "#737373",
+    "heading": "Newsreader",
+    "body": "Source Serif 4",
+    "radius": "0px"
+  },
+  {
+    "id": "P29",
+    "name": "Warm Gray",
+    "mood": [
+      "neutro",
+      "profesional",
+      "elegante",
+      "discreto"
+    ],
+    "industries": [
+      "Consultoría",
+      "Contabilidad",
+      "Abogados",
+      "Notaría",
+      "Asesoría"
+    ],
+    "category": "profesional",
+    "primaryLight": "#44403c",
+    "primaryDark": "#d6d3d1",
+    "accentLight": "#78716c",
+    "heading": "Merriweather",
+    "body": "Open Sans",
+    "radius": "6px"
+  },
+  {
+    "id": "P30",
+    "name": "Cool Zinc",
+    "mood": [
+      "moderno",
+      "limpio",
+      "tech",
+      "preciso"
+    ],
+    "industries": [
+      "Fintech",
+      "Productivity app",
+      "Dashboard",
+      "Analytics",
+      "CRM"
+    ],
+    "category": "tech",
+    "primaryLight": "#27272a",
+    "primaryDark": "#d4d4d8",
+    "accentLight": "#52525b",
+    "heading": "Inter",
+    "body": "Inter",
+    "radius": "8px"
+  },
+  {
+    "id": "P31",
+    "name": "Aurora Gradient",
+    "mood": [
+      "futurista",
+      "mágico",
+      "AI",
+      "innovador"
+    ],
+    "industries": [
+      "AI/ML",
+      "Crypto",
+      "Metaverso",
+      "Music streaming",
+      "Creative tools"
+    ],
+    "category": "tech",
+    "primaryLight": "#7c3aed",
+    "primaryDark": "#a78bfa",
+    "accentLight": "#06b6d4",
+    "heading": "Space Grotesk",
+    "body": "Inter",
+    "radius": "16px"
+  },
+  {
+    "id": "P32",
+    "name": "Sunset Glow",
+    "mood": [
+      "cálido",
+      "inspirador",
+      "creativo",
+      "energético"
+    ],
+    "industries": [
+      "Travel",
+      "Festival",
+      "Lifestyle blog",
+      "Fotografía",
+      "Coaching"
+    ],
+    "category": "energético",
+    "primaryLight": "#ea580c",
+    "primaryDark": "#fb923c",
+    "accentLight": "#e11d48",
+    "heading": "Sora",
+    "body": "Outfit",
+    "radius": "12px"
+  },
+  {
+    "id": "P33",
+    "name": "Medical Clean",
+    "mood": [
+      "limpio",
+      "confiable",
+      "profesional",
+      "salud"
+    ],
+    "industries": [
+      "Hospital",
+      "Clínica",
+      "Dentista",
+      "Fisioterapia",
+      "Laboratorio"
+    ],
+    "category": "profesional",
+    "primaryLight": "#0077b6",
+    "primaryDark": "#48cae4",
+    "accentLight": "#00b4d8",
+    "heading": "Plus Jakarta Sans",
+    "body": "DM Sans",
+    "radius": "12px"
+  },
+  {
+    "id": "P34",
+    "name": "Legal Classic",
+    "mood": [
+      "serio",
+      "respetable",
+      "tradicional",
+      "estable"
+    ],
+    "industries": [
+      "Bufete abogados",
+      "Notaría",
+      "Tribunal",
+      "Asesoría fiscal",
+      "Gestora"
+    ],
+    "category": "profesional",
+    "primaryLight": "#2c2c54",
+    "primaryDark": "#aeaeb2",
+    "accentLight": "#706f6c",
+    "heading": "Libre Baskerville",
+    "body": "Crimson Pro",
+    "radius": "4px"
+  },
+  {
+    "id": "P35",
+    "name": "Restaurant Warm",
+    "mood": [
+      "apetitoso",
+      "cálido",
+      "acogedor",
+      "gastronómico"
+    ],
+    "industries": [
+      "Restaurante",
+      "Catering",
+      "Food truck",
+      "Pizzería",
+      "Taberna"
+    ],
+    "category": "cálido",
+    "primaryLight": "#9a3412",
+    "primaryDark": "#fb923c",
+    "accentLight": "#c2410c",
+    "heading": "Fraunces",
+    "body": "Karla",
+    "radius": "8px"
+  },
+  {
+    "id": "P36",
+    "name": "Education Bright",
+    "mood": [
+      "accesible",
+      "amigable",
+      "educativo",
+      "claro"
+    ],
+    "industries": [
+      "Colegio",
+      "Academia",
+      "E-learning",
+      "Biblioteca",
+      "Centro formación"
+    ],
+    "category": "fresco",
+    "primaryLight": "#1d4ed8",
+    "primaryDark": "#60a5fa",
+    "accentLight": "#f59e0b",
+    "heading": "Lexend",
+    "body": "Nunito",
+    "radius": "12px"
+  },
+  {
+    "id": "P37",
+    "name": "Real Estate",
+    "mood": [
+      "confiable",
+      "premium",
+      "estable",
+      "aspiracional"
+    ],
+    "industries": [
+      "Inmobiliaria",
+      "Constructora",
+      "Promotora",
+      "Arquitecto",
+      "Home staging"
+    ],
+    "category": "premium",
+    "primaryLight": "#1e3a5f",
+    "primaryDark": "#6b9dc2",
+    "accentLight": "#c7a95c",
+    "heading": "Cormorant Garamond",
+    "body": "Raleway",
+    "radius": "4px"
+  },
+  {
+    "id": "P38",
+    "name": "Gym Power",
+    "mood": [
+      "poderoso",
+      "motivador",
+      "energético",
+      "fuerte"
+    ],
+    "industries": [
+      "Gimnasio",
+      "CrossFit",
+      "MMA",
+      "Personal trainer",
+      "Suplementos"
+    ],
+    "category": "energético",
+    "primaryLight": "#dc2626",
+    "primaryDark": "#ef4444",
+    "accentLight": "#171717",
+    "heading": "Bebas Neue",
+    "body": "Barlow",
+    "radius": "4px"
+  },
+  {
+    "id": "P39",
+    "name": "Beauty Blush",
+    "mood": [
+      "femenino",
+      "elegante",
+      "delicado",
+      "premium"
+    ],
+    "industries": [
+      "Salón belleza",
+      "Peluquería",
+      "Estética",
+      "Nail art",
+      "Cosmética"
+    ],
+    "category": "suave",
+    "primaryLight": "#be185d",
+    "primaryDark": "#f472b6",
+    "accentLight": "#f9a8d4",
+    "heading": "Playfair Display",
+    "body": "Lato",
+    "radius": "20px"
+  },
+  {
+    "id": "P40",
+    "name": "Auto Mechanic",
+    "mood": [
+      "industrial",
+      "fuerte",
+      "práctico",
+      "fiable"
+    ],
+    "industries": [
+      "Taller mecánico",
+      "Automoción",
+      "Ferretería",
+      "Construcción",
+      "Fontanería"
+    ],
+    "category": "profesional",
+    "primaryLight": "#1f2937",
+    "primaryDark": "#d1d5db",
+    "accentLight": "#f59e0b",
+    "heading": "Oswald",
+    "body": "Roboto",
+    "radius": "4px"
+  }
+]

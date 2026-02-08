@@ -1,0 +1,1 @@
+{"version":3,"file":"recommend.d.ts","sourceRoot":"","sources":["../../src/tools/recommend.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,oBAAoB,EAAE,MAAM,aAAa,CAAC;AAExD;;GAEG;AACH,wBAAsB,eAAe,CAAC,YAAY,EAAE,MAAM,GAAG,OAAO,CAAC;IACnE,eAAe,EAAE,oBAAoB,EAAE,CAAC;IACxC,KAAK,EAAE,MAAM,CAAC;CACf,CAAC,CAsFD"}

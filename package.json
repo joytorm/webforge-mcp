@@ -1,0 +1,56 @@
+{
+  "name": "@joytorm/webforge-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for WebForge - create and manage websites for local businesses",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "webforge-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "seed": "tsx src/db/seed.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "webforge",
+    "website-builder",
+    "local-business",
+    "cursor",
+    "claude",
+    "antigravity"
+  ],
+  "author": "Joytorm <contact@joytorm.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joytorm/webforge-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joytorm/webforge-mcp/issues"
+  },
+  "homepage": "https://github.com/joytorm/webforge-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "@supabase/supabase-js": "^2.39.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.1.1",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

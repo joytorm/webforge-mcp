@@ -1,0 +1,101 @@
+Style ID,Style Name,Category,Best Palette 1,Score 1,Best Palette 2,Score 2,Best Palette 3,Score 3
+S01,"Tech Minimal",minimalist,P01 Corporate Blue,5,P29 Warm Gray,5,P04 Indigo SaaS,4
+S02,"Minimalist Monochrome",minimalist,P02 Slate Professional,5,P16 Midnight Mono,5,P28 Pure Monochrome,5
+S03,"Mondrian / De Stijl",geometric,P02 Slate Professional,5,P16 Midnight Mono,4,P19 Creative Purple,4
+S04,"Swiss / International Typographic",minimalist,P01 Corporate Blue,5,P03 Navy Trust,4,P29 Warm Gray,4
+S05,"Brutalist",bold,P02 Slate Professional,4,P16 Midnight Mono,4,P19 Creative Purple,4
+S06,"Cyberpunk",futuristic,P05 Deep Violet,5,P31 Aurora Gradient,5,P18 Carbon Tech,5
+S07,"Retro 80s (Synthwave)",retro,P05 Deep Violet,5,P32 Sunset Glow,5,P11 Sunrise Energy,4
+S08,"Retro 60s–70s (Print Grain)",retro,P08 Earth Tone,5,P26 Warm Amber,5,P27 Peach Soft,4
+S09,"Memphis",bold,P11 Sunrise Energy,5,P12 Electric Coral,3,P05 Deep Violet,2
+S10,"Luxury Editorial",editorial,P15 Golden Luxury,5,P22 Royal Burgundy,5,P02 Slate Professional,3
+S11,"Japanese Minimal",zen,P07 Sage Calm,5,P02 Slate Professional,4,P06 Forest Green,4
+S12,"Nature Organic",organic,P06 Forest Green,5,P07 Sage Calm,4,P24 Mint Clean,3
+S13,"Material-ish",material,P04 Indigo SaaS,5,P01 Corporate Blue,4,P30 Cool Zinc,4
+S14,"Glassmorphism",material,P04 Indigo SaaS,5,P30 Cool Zinc,5,P31 Aurora Gradient,5
+S15,"Neumorphism",material,P07 Sage Calm,2,P33 Medical Clean,2,P36 Education Bright,2
+S16,"Terminal / Hacker",dark,P18 Carbon Tech,4,P04 Indigo SaaS,4,P05 Deep Violet,2
+S17,"Bauhaus Modernism",geometric,P02 Slate Professional,5,P16 Midnight Mono,4,P19 Creative Purple,4
+S18,"Retro Pixel UI",retro,P08 Earth Tone,2,P09 Terracotta,2,P26 Warm Amber,2
+S19,"Aesthetic Harmony",minimalist,P01 Corporate Blue,5,P29 Warm Gray,4,P04 Indigo SaaS,3
+S20,"Aurora Borealis",futuristic,P05 Deep Violet,5,P31 Aurora Gradient,5,P30 Cool Zinc,4
+S21,"Claymorphism",3d,P08 Earth Tone,3,P04 Indigo SaaS,2,P06 Forest Green,2
+S22,"Dark Mode Elegance",dark,P05 Deep Violet,5,P31 Aurora Gradient,5,P30 Cool Zinc,4
+S23,"Doodle Sketch",artistic,P20 Pastel Dream,3,P03 Navy Trust,2,P39 Beauty Blush,2
+S24,"Minimalist Line Art",minimalist,P02 Slate Professional,5,P16 Midnight Mono,5,P15 Golden Luxury,3
+S25,"Paper Craft",artistic,P20 Pastel Dream,5,P19 Creative Purple,2,P27 Peach Soft,2
+S26,"Flat 2.0",minimalist,P11 Sunrise Energy,5,P04 Indigo SaaS,4,P03 Navy Trust,4
+S27,"Y2K Aesthetic",retro,P14 Hot Pink,5,P12 Electric Coral,4,P17 Dark Elegance,2
+S28,"Solarpunk",futuristic,P04 Indigo SaaS,3,P18 Carbon Tech,3,P06 Forest Green,3
+S29,"Art Deco",artistic,P15 Golden Luxury,4,P22 Royal Burgundy,3,P05 Deep Violet,3
+S30,"Industrial",bold,P40 Auto Mechanic,2,P11 Sunrise Energy,2,P12 Electric Coral,2
+S31,"Skeuomorphic",retro,P12 Electric Coral,3,P17 Dark Elegance,2,P11 Sunrise Energy,2
+S32,"Windows 95",retro,P04 Indigo SaaS,3,P18 Carbon Tech,3,P01 Corporate Blue,2
+S33,"Liquid Metal",futuristic,P17 Dark Elegance,5,P04 Indigo SaaS,4,P05 Deep Violet,4
+S34,"Holographic",futuristic,P27 Peach Soft,5,P05 Deep Violet,5,P14 Hot Pink,4
+S35,"Blueprint",themed,P13 Neon Lime,3,P02 Slate Professional,2,P16 Midnight Mono,2
+S36,"Chalkboard",themed,P08 Earth Tone,5,P27 Peach Soft,3,P26 Warm Amber,3
+S37,"Newspaper",editorial,P28 Pure Monochrome,5,P16 Midnight Mono,3,P21 Bold Red,2
+S38,"Magazine",editorial,P14 Hot Pink,4,P02 Slate Professional,3,P28 Pure Monochrome,3
+S39,"Comic Book",artistic,P05 Deep Violet,3,P18 Carbon Tech,3,P13 Neon Lime,2
+S40,"Postcard",retro,P09 Terracotta,4,P22 Royal Burgundy,3,P06 Forest Green,3
+S41,"Polaroid",retro,P11 Sunrise Energy,4,P32 Sunset Glow,4,P16 Midnight Mono,3
+S42,"Ticket Stub",themed,P11 Sunrise Energy,3,P17 Dark Elegance,2,P27 Peach Soft,2
+S43,"Low Poly",3d,P18 Carbon Tech,4,P05 Deep Violet,3,P04 Indigo SaaS,3
+S44,"Isometric",3d,P04 Indigo SaaS,5,P01 Corporate Blue,3,P16 Midnight Mono,3
+S45,"Voxel",3d,P18 Carbon Tech,4,P05 Deep Violet,2,P04 Indigo SaaS,2
+S46,"Abstract Memphis",bold,P11 Sunrise Energy,5,P12 Electric Coral,4,P27 Peach Soft,4
+S47,"Brutalist 3D",3d,P16 Midnight Mono,3,P02 Slate Professional,2,P04 Indigo SaaS,2
+S48,"Fluid 3D",3d,P31 Aurora Gradient,3,P27 Peach Soft,2,P39 Beauty Blush,2
+S49,"Watercolor",artistic,P27 Peach Soft,4,P20 Pastel Dream,3,P28 Pure Monochrome,2
+S50,"Collage",artistic,P28 Pure Monochrome,3,P12 Electric Coral,3,P17 Dark Elegance,2
+S51,"Hand Drawn",artistic,P02 Slate Professional,4,P16 Midnight Mono,4,P19 Creative Purple,3
+S52,"Pop Art",artistic,P12 Electric Coral,4,P05 Deep Violet,2,P28 Pure Monochrome,2
+S53,"Graffiti",bold,P12 Electric Coral,5,P05 Deep Violet,2,P11 Sunrise Energy,2
+S54,"Art Nouveau",artistic,P27 Peach Soft,4,P07 Sage Calm,3,P15 Golden Luxury,3
+S55,"Oceanic",themed,P10 Ocean Breeze,2,P21 Bold Red,2,P35 Restaurant Warm,2
+S56,"Forest",themed,P08 Earth Tone,3,P09 Terracotta,3,P06 Forest Green,2
+S57,"Desert",themed,P08 Earth Tone,5,P26 Warm Amber,4,P27 Peach Soft,3
+S58,"Polar",themed,P24 Mint Clean,3,P13 Neon Lime,3,P14 Hot Pink,2
+S59,"Jungle",themed,P06 Forest Green,2,P08 Earth Tone,2,P09 Terracotta,2
+S60,"Volcanic",themed,P13 Neon Lime,3,P11 Sunrise Energy,3,P21 Bold Red,3
+S61,"Leather",material,P17 Dark Elegance,3,P04 Indigo SaaS,2,P18 Carbon Tech,2
+S62,"Denim",material,P01 Corporate Blue,2,P03 Navy Trust,2,P04 Indigo SaaS,2
+S63,"Brushed Steel",material,P17 Dark Elegance,2,P30 Cool Zinc,2,P04 Indigo SaaS,2
+S64,"Carbon Fiber",material,P17 Dark Elegance,3,P05 Deep Violet,2,P01 Corporate Blue,2
+S65,"Stained Glass",artistic,P39 Beauty Blush,2,P11 Sunrise Energy,2,P12 Electric Coral,2
+S66,"Knitwear",material,P27 Peach Soft,2,P02 Slate Professional,2,P04 Indigo SaaS,2
+S67,"Cybernetic",futuristic,P04 Indigo SaaS,4,P13 Neon Lime,4,P18 Carbon Tech,4
+S68,"Steampunk",retro,P15 Golden Luxury,2,P08 Earth Tone,2,P09 Terracotta,2
+S69,"Alien",futuristic,P18 Carbon Tech,5,P05 Deep Violet,5,P17 Dark Elegance,4
+S70,"Fantasy",themed,P05 Deep Violet,3,P15 Golden Luxury,3,P08 Earth Tone,2
+S71,"Wasteland",themed,P12 Electric Coral,2,P06 Forest Green,2,P08 Earth Tone,2
+S72,"Starship",futuristic,P07 Sage Calm,3,P04 Indigo SaaS,3,P30 Cool Zinc,3
+S73,"Impressionist",artistic,P22 Royal Burgundy,3,P20 Pastel Dream,3,P16 Midnight Mono,2
+S74,"Cubist",artistic,P02 Slate Professional,4,P16 Midnight Mono,3,P19 Creative Purple,3
+S75,"Surrealist",artistic,P28 Pure Monochrome,3,P39 Beauty Blush,3,P08 Earth Tone,2
+S76,"Renaissance",artistic,P36 Education Bright,2,P19 Creative Purple,2,P21 Bold Red,2
+S77,"Ukiyo-e",artistic,P13 Neon Lime,4,P39 Beauty Blush,4,P08 Earth Tone,3
+S78,"Gothic",dark,P17 Dark Elegance,4,P15 Golden Luxury,3,P12 Electric Coral,2
+S79,"Corporate Clean",minimalist,P01 Corporate Blue,5,P03 Navy Trust,4,P29 Warm Gray,3
+S80,"Startup Vibrant",minimalist,P01 Corporate Blue,5,P04 Indigo SaaS,4,P13 Neon Lime,4
+S81,"Enterprise Blue",dark,P30 Cool Zinc,4,P03 Navy Trust,3,P04 Indigo SaaS,2
+S82,"Fintech Trust",minimalist,P01 Corporate Blue,5,P05 Deep Violet,5,P30 Cool Zinc,3
+S83,"Health Medical",minimalist,P23 Teal Fresh,5,P24 Mint Clean,5,P33 Medical Clean,4
+S84,"Eco Green",organic,P06 Forest Green,4,P35 Restaurant Warm,2,P07 Sage Calm,2
+S85,"Kids Playful",bold,P11 Sunrise Energy,3,P13 Neon Lime,3,P21 Bold Red,3
+S86,"Gamer RGB",dark,P18 Carbon Tech,5,P05 Deep Violet,4,P13 Neon Lime,3
+S87,"Luxury Gold",dark,P15 Golden Luxury,5,P05 Deep Violet,4,P22 Royal Burgundy,3
+S88,"Luxury Silver",minimalist,P30 Cool Zinc,3,P23 Teal Fresh,3,P13 Neon Lime,2
+S89,"Minimalist Serif",minimalist,P28 Pure Monochrome,2,P16 Midnight Mono,2,P01 Corporate Blue,2
+S90,"Brutalist Color",bold,P32 Sunset Glow,5,P14 Hot Pink,4,P02 Slate Professional,3
+S91,"E-ink Paper",minimalist,P02 Slate Professional,3,P29 Warm Gray,3,P28 Pure Monochrome,2
+S92,"OLED Black",dark,P17 Dark Elegance,4,P31 Aurora Gradient,3,P05 Deep Violet,2
+S93,"Terminal Retro",retro,P04 Indigo SaaS,3,P18 Carbon Tech,2,P13 Neon Lime,2
+S94,"Code Editor",dark,P04 Indigo SaaS,4,P18 Carbon Tech,4,P05 Deep Violet,3
+S95,"Data Dashboard",minimalist,P30 Cool Zinc,4,P01 Corporate Blue,4,P04 Indigo SaaS,2
+S96,"SciFi HUD",futuristic,P18 Carbon Tech,5,P05 Deep Violet,4,P04 Indigo SaaS,3
+S97,"Frosted Glass",material,P01 Corporate Blue,4,P30 Cool Zinc,4,P04 Indigo SaaS,4
+S98,"Acrylic Fluid",material,P30 Cool Zinc,4,P25 Sky Clarity,2,P04 Indigo SaaS,2
+S99,"Material You",material,P25 Sky Clarity,3,P30 Cool Zinc,3,P07 Sage Calm,2
+S100,"The Ultimate",futuristic,P05 Deep Violet,4,P31 Aurora Gradient,3,P04 Indigo SaaS,2

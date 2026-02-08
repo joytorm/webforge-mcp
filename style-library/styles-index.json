@@ -1,0 +1,802 @@
+[
+  {
+    "id": "S01",
+    "name": "Tech Minimal",
+    "industry": "SaaS",
+    "palette_summary": "Neutral grays with a single accent color. Clean backgrounds, subtle borders.",
+    "prompt_file": "prompts/S01.md",
+    "raw_length": 2497
+  },
+  {
+    "id": "S02",
+    "name": "Minimalist Monochrome",
+    "industry": "SaaS",
+    "palette_summary": "Pure black and white with occasional gray. No colors.",
+    "prompt_file": "prompts/S02.md",
+    "raw_length": 2412
+  },
+  {
+    "id": "S03",
+    "name": "Mondrian / De Stijl",
+    "industry": "SaaS",
+    "palette_summary": "Primary colors only (red, blue, yellow) on white/black. No gradients.",
+    "prompt_file": "prompts/S03.md",
+    "raw_length": 2332
+  },
+  {
+    "id": "S04",
+    "name": "Swiss / International Typographic",
+    "industry": "SaaS",
+    "palette_summary": "Limited palette. Often monochromatic with one accent.",
+    "prompt_file": "prompts/S04.md",
+    "raw_length": 2343
+  },
+  {
+    "id": "S05",
+    "name": "Brutalist",
+    "industry": "SaaS",
+    "palette_summary": "Raw, unrefined colors. High contrast. Often monochrome.",
+    "prompt_file": "prompts/S05.md",
+    "raw_length": 2291
+  },
+  {
+    "id": "S06",
+    "name": "Cyberpunk",
+    "industry": "SaaS",
+    "palette_summary": "Neon colors (cyan, magenta, yellow) on dark backgrounds. Glowing effects.",
+    "prompt_file": "prompts/S06.md",
+    "raw_length": 2469
+  },
+  {
+    "id": "S07",
+    "name": "Retro 80s (Synthwave)",
+    "industry": "SaaS",
+    "palette_summary": "Gradient neons (pink, purple, cyan). Sunset palettes. Dark backgrounds.",
+    "prompt_file": "prompts/S07.md",
+    "raw_length": 2524
+  },
+  {
+    "id": "S08",
+    "name": "Retro 60s–70s (Print Grain)",
+    "industry": "SaaS",
+    "palette_summary": "Warm, muted colors. Earthy tones. Vintage palette.",
+    "prompt_file": "prompts/S08.md",
+    "raw_length": 2424
+  },
+  {
+    "id": "S09",
+    "name": "Memphis",
+    "industry": "SaaS",
+    "palette_summary": "Bold, clashing colors. Primary + pastels. High saturation.",
+    "prompt_file": "prompts/S09.md",
+    "raw_length": 2540
+  },
+  {
+    "id": "S10",
+    "name": "Luxury Editorial",
+    "industry": "SaaS",
+    "palette_summary": "Muted, sophisticated colors. Gold accents. Cream backgrounds.",
+    "prompt_file": "prompts/S10.md",
+    "raw_length": 2378
+  },
+  {
+    "id": "S11",
+    "name": "Japanese Minimal",
+    "industry": "SaaS",
+    "palette_summary": "Muted, natural colors. Lots of white space. Subtle accents.",
+    "prompt_file": "prompts/S11.md",
+    "raw_length": 2352
+  },
+  {
+    "id": "S12",
+    "name": "Nature Organic",
+    "industry": "SaaS",
+    "palette_summary": "Earthy, natural colors. Greens, browns, blues. Organic feel.",
+    "prompt_file": "prompts/S12.md",
+    "raw_length": 2440
+  },
+  {
+    "id": "S13",
+    "name": "Material-ish",
+    "industry": "SaaS",
+    "palette_summary": "Bold primary colors. White backgrounds. Systematic palette.",
+    "prompt_file": "prompts/S13.md",
+    "raw_length": 2599
+  },
+  {
+    "id": "S14",
+    "name": "Glassmorphism",
+    "industry": "SaaS",
+    "palette_summary": "Translucent colors. Gradient backgrounds. Frosted effects.",
+    "prompt_file": "prompts/S14.md",
+    "raw_length": 2570
+  },
+  {
+    "id": "S15",
+    "name": "Neumorphism",
+    "industry": "SaaS",
+    "palette_summary": "Monochromatic. Soft, muted backgrounds. Subtle color shifts.",
+    "prompt_file": "prompts/S15.md",
+    "raw_length": 2484
+  },
+  {
+    "id": "S16",
+    "name": "Terminal / Hacker",
+    "industry": "SaaS",
+    "palette_summary": "Green/amber on black. Monochrome terminal colors.",
+    "prompt_file": "prompts/S16.md",
+    "raw_length": 2382
+  },
+  {
+    "id": "S17",
+    "name": "Bauhaus Modernism",
+    "industry": "SaaS",
+    "palette_summary": "Primary colors only. Red, blue, yellow. Bold contrasts.",
+    "prompt_file": "prompts/S17.md",
+    "raw_length": 2367
+  },
+  {
+    "id": "S18",
+    "name": "Retro Pixel UI",
+    "industry": "SaaS",
+    "palette_summary": "Limited palette. Pixel art colors. Retro gaming.",
+    "prompt_file": "prompts/S18.md",
+    "raw_length": 2257
+  },
+  {
+    "id": "S19",
+    "name": "Aesthetic Harmony",
+    "industry": "SaaS",
+    "palette_summary": "Analogous color harmony with strategic accent. Soft linear gradients create dept",
+    "prompt_file": "prompts/S19.md",
+    "raw_length": 4417
+  },
+  {
+    "id": "S20",
+    "name": "Aurora Borealis",
+    "industry": "Entertainment",
+    "palette_summary": "Aurora-inspired color flows. Ethereal gradients with organic transitions. Biolum",
+    "prompt_file": "prompts/S20.md",
+    "raw_length": 3401
+  },
+  {
+    "id": "S21",
+    "name": "Claymorphism",
+    "industry": "SaaS",
+    "palette_summary": "Earthy, muted tones. Soft clay colors with natural warmth. Subtle variations cre",
+    "prompt_file": "prompts/S21.md",
+    "raw_length": 2882
+  },
+  {
+    "id": "S22",
+    "name": "Dark Mode Elegance",
+    "industry": "SaaS",
+    "palette_summary": "Dark mode with cyan/purple accents. High contrast for readability. Subtle gradie",
+    "prompt_file": "prompts/S22.md",
+    "raw_length": 2786
+  },
+  {
+    "id": "S23",
+    "name": "Doodle Sketch",
+    "industry": "SaaS",
+    "palette_summary": "Playful pastel palette. Bright, cheerful colors. Hand-drawn aesthetic.",
+    "prompt_file": "prompts/S23.md",
+    "raw_length": 2596
+  },
+  {
+    "id": "S24",
+    "name": "Minimalist Line Art",
+    "industry": "SaaS",
+    "palette_summary": "Minimal cyan/blue palette. Clean tech aesthetic. High contrast.",
+    "prompt_file": "prompts/S24.md",
+    "raw_length": 2531
+  },
+  {
+    "id": "S25",
+    "name": "Paper Craft",
+    "industry": "SaaS",
+    "palette_summary": "Pastel, paper-like colors. White, beige, light blue, soft shadows.",
+    "prompt_file": "prompts/S25.md",
+    "raw_length": 2461
+  },
+  {
+    "id": "S26",
+    "name": "Flat 2.0",
+    "industry": "SaaS",
+    "palette_summary": "Vibrant colors, white background. Material Design 3 inspired.",
+    "prompt_file": "prompts/S26.md",
+    "raw_length": 2373
+  },
+  {
+    "id": "S27",
+    "name": "Y2K Aesthetic",
+    "industry": "SaaS",
+    "palette_summary": "Hot pink, electric blue, silver/chrome, black.",
+    "prompt_file": "prompts/S27.md",
+    "raw_length": 2312
+  },
+  {
+    "id": "S28",
+    "name": "Solarpunk",
+    "industry": "SaaS",
+    "palette_summary": "Natural greens, warm yellows, white/cream. Organic feel.",
+    "prompt_file": "prompts/S28.md",
+    "raw_length": 2372
+  },
+  {
+    "id": "S29",
+    "name": "Art Deco",
+    "industry": "SaaS",
+    "palette_summary": "Gold, black, navy blue, emerald green. Luxury contrast.",
+    "prompt_file": "prompts/S29.md",
+    "raw_length": 2332
+  },
+  {
+    "id": "S30",
+    "name": "Industrial",
+    "industry": "SaaS",
+    "palette_summary": "Safety yellow, black, concrete gray. Warning stripes.",
+    "prompt_file": "prompts/S30.md",
+    "raw_length": 2491
+  },
+  {
+    "id": "S31",
+    "name": "Skeuomorphic",
+    "industry": "SaaS",
+    "palette_summary": "Realistic textures: Leather (browns), Brushed Metal (silvers), Wood. High detail",
+    "prompt_file": "prompts/S31.md",
+    "raw_length": 2597
+  },
+  {
+    "id": "S32",
+    "name": "Windows 95",
+    "industry": "SaaS",
+    "palette_summary": "Windows 95 Gray (#C0C0C0), Black, White, Navy Blue title bars.",
+    "prompt_file": "prompts/S32.md",
+    "raw_length": 2566
+  },
+  {
+    "id": "S33",
+    "name": "Liquid Metal",
+    "industry": "SaaS",
+    "palette_summary": "Silver, Chrome, Mercury, iridescent highlights. Dark or reflective background.",
+    "prompt_file": "prompts/S33.md",
+    "raw_length": 2394
+  },
+  {
+    "id": "S34",
+    "name": "Holographic",
+    "industry": "SaaS",
+    "palette_summary": "Iridescent, pastel gradients (pink, cyan, purple), silver/white accents.",
+    "prompt_file": "prompts/S34.md",
+    "raw_length": 2422
+  },
+  {
+    "id": "S35",
+    "name": "Blueprint",
+    "industry": "SaaS",
+    "palette_summary": "Blueprint Blue (#0055AA), White lines. Technical high contrast.",
+    "prompt_file": "prompts/S35.md",
+    "raw_length": 2334
+  },
+  {
+    "id": "S36",
+    "name": "Chalkboard",
+    "industry": "SaaS",
+    "palette_summary": "Chalkboard Green or Black, Chalk White, Pastel accent chalks.",
+    "prompt_file": "prompts/S36.md",
+    "raw_length": 2400
+  },
+  {
+    "id": "S37",
+    "name": "Newspaper",
+    "industry": "SaaS",
+    "palette_summary": "Newsprint Grey (#F0F0F0), Ink Black (#1A1A1A). High contrast monochrome.",
+    "prompt_file": "prompts/S37.md",
+    "raw_length": 2351
+  },
+  {
+    "id": "S38",
+    "name": "Magazine",
+    "industry": "SaaS",
+    "palette_summary": "High fashion contrast. Black/White base with bold accent colors (Hot Pink, Elect",
+    "prompt_file": "prompts/S38.md",
+    "raw_length": 2337
+  },
+  {
+    "id": "S39",
+    "name": "Comic Book",
+    "industry": "SaaS",
+    "palette_summary": "CMYK primaries (Cyan, Magenta, Yellow, Black). Halftone textures.",
+    "prompt_file": "prompts/S39.md",
+    "raw_length": 2382
+  },
+  {
+    "id": "S40",
+    "name": "Postcard",
+    "industry": "SaaS",
+    "palette_summary": "Warm, sun-faded colors. Sepia tones, muted blues and greens.",
+    "prompt_file": "prompts/S40.md",
+    "raw_length": 2248
+  },
+  {
+    "id": "S41",
+    "name": "Polaroid",
+    "industry": "SaaS",
+    "palette_summary": "White frame, saturated/filtered photo area. Marker ink colors.",
+    "prompt_file": "prompts/S41.md",
+    "raw_length": 2370
+  },
+  {
+    "id": "S42",
+    "name": "Ticket Stub",
+    "industry": "SaaS",
+    "palette_summary": "Faded paper colors (yellows, pinks, blues), Black ink. Grunge textures.",
+    "prompt_file": "prompts/S42.md",
+    "raw_length": 2363
+  },
+  {
+    "id": "S43",
+    "name": "Low Poly",
+    "industry": "SaaS",
+    "palette_summary": "Vibrant polygons with computed lighting (facets). Bright saturated colors.",
+    "prompt_file": "prompts/S43.md",
+    "raw_length": 2298
+  },
+  {
+    "id": "S44",
+    "name": "Isometric",
+    "industry": "SaaS",
+    "palette_summary": "Pastel colors with distinct light/dark sides for 3D effect.",
+    "prompt_file": "prompts/S44.md",
+    "raw_length": 2294
+  },
+  {
+    "id": "S45",
+    "name": "Voxel",
+    "industry": "SaaS",
+    "palette_summary": "Blocky colors, pixel art palette translated to 3D.",
+    "prompt_file": "prompts/S45.md",
+    "raw_length": 2283
+  },
+  {
+    "id": "S46",
+    "name": "Abstract Memphis",
+    "industry": "SaaS",
+    "palette_summary": "Pastel pinks, blues, yellows with black patterns.",
+    "prompt_file": "prompts/S46.md",
+    "raw_length": 2327
+  },
+  {
+    "id": "S47",
+    "name": "Brutalist 3D",
+    "industry": "SaaS",
+    "palette_summary": "Concrete greys, raw materials, metallic accents.",
+    "prompt_file": "prompts/S47.md",
+    "raw_length": 2154
+  },
+  {
+    "id": "S48",
+    "name": "Fluid 3D",
+    "industry": "SaaS",
+    "palette_summary": "Liquid gradients, iridescent colors, oil slicks.",
+    "prompt_file": "prompts/S48.md",
+    "raw_length": 2341
+  },
+  {
+    "id": "S49",
+    "name": "Watercolor",
+    "industry": "SaaS",
+    "palette_summary": "Washed out pastels, translucent layers, paper textures.",
+    "prompt_file": "prompts/S49.md",
+    "raw_length": 2515
+  },
+  {
+    "id": "S50",
+    "name": "Collage",
+    "industry": "SaaS",
+    "palette_summary": "Mixed media colors, newsprint greys, bright cutouts.",
+    "prompt_file": "prompts/S50.md",
+    "raw_length": 2245
+  },
+  {
+    "id": "S51",
+    "name": "Hand Drawn",
+    "industry": "SaaS",
+    "palette_summary": "Black ink on white/cream paper. Minimal color accents.",
+    "prompt_file": "prompts/S51.md",
+    "raw_length": 2295
+  },
+  {
+    "id": "S52",
+    "name": "Pop Art",
+    "industry": "SaaS",
+    "palette_summary": "CMYK primaries, extremely vibrant and contrasting.",
+    "prompt_file": "prompts/S52.md",
+    "raw_length": 2273
+  },
+  {
+    "id": "S53",
+    "name": "Graffiti",
+    "industry": "SaaS",
+    "palette_summary": "Neon sprays on dark concrete/brick walls.",
+    "prompt_file": "prompts/S53.md",
+    "raw_length": 2238
+  },
+  {
+    "id": "S54",
+    "name": "Art Nouveau",
+    "industry": "SaaS",
+    "palette_summary": "Muted golds, olive greens, floral tones.",
+    "prompt_file": "prompts/S54.md",
+    "raw_length": 2211
+  },
+  {
+    "id": "S55",
+    "name": "Oceanic",
+    "industry": "SaaS",
+    "palette_summary": "Deep blues, teals, foam whites.",
+    "prompt_file": "prompts/S55.md",
+    "raw_length": 2148
+  },
+  {
+    "id": "S56",
+    "name": "Forest",
+    "industry": "SaaS",
+    "palette_summary": "Forest greens, earthy browns, sun rays.",
+    "prompt_file": "prompts/S56.md",
+    "raw_length": 2130
+  },
+  {
+    "id": "S57",
+    "name": "Desert",
+    "industry": "SaaS",
+    "palette_summary": "Warm sands, oranges, scorched reds, bright sky blue.",
+    "prompt_file": "prompts/S57.md",
+    "raw_length": 2064
+  },
+  {
+    "id": "S58",
+    "name": "Polar",
+    "industry": "SaaS",
+    "palette_summary": "Icy whites, pale cyans, deep freeze blues.",
+    "prompt_file": "prompts/S58.md",
+    "raw_length": 2188
+  },
+  {
+    "id": "S59",
+    "name": "Jungle",
+    "industry": "SaaS",
+    "palette_summary": "Vibrant tropical greens, exotic flower pinks/yellows.",
+    "prompt_file": "prompts/S59.md",
+    "raw_length": 2073
+  },
+  {
+    "id": "S60",
+    "name": "Volcanic",
+    "industry": "SaaS",
+    "palette_summary": "Charcoal blacks, magma reds, ash greys.",
+    "prompt_file": "prompts/S60.md",
+    "raw_length": 2128
+  },
+  {
+    "id": "S61",
+    "name": "Leather",
+    "industry": "SaaS",
+    "palette_summary": "Rich tans, browns, stitching yellows.",
+    "prompt_file": "prompts/S61.md",
+    "raw_length": 2048
+  },
+  {
+    "id": "S62",
+    "name": "Denim",
+    "industry": "SaaS",
+    "palette_summary": "Indigo blues, white stitching, copper rivets.",
+    "prompt_file": "prompts/S62.md",
+    "raw_length": 2044
+  },
+  {
+    "id": "S63",
+    "name": "Brushed Steel",
+    "industry": "SaaS",
+    "palette_summary": "Silvers, greys, reflections.",
+    "prompt_file": "prompts/S63.md",
+    "raw_length": 2053
+  },
+  {
+    "id": "S64",
+    "name": "Carbon Fiber",
+    "industry": "SaaS",
+    "palette_summary": "Black and dark grey weave.",
+    "prompt_file": "prompts/S64.md",
+    "raw_length": 2087
+  },
+  {
+    "id": "S65",
+    "name": "Stained Glass",
+    "industry": "SaaS",
+    "palette_summary": "Vibrant translucent colors, black lead lines.",
+    "prompt_file": "prompts/S65.md",
+    "raw_length": 2213
+  },
+  {
+    "id": "S66",
+    "name": "Knitwear",
+    "industry": "SaaS",
+    "palette_summary": "Soft pastels, whites, gray textures.",
+    "prompt_file": "prompts/S66.md",
+    "raw_length": 2042
+  },
+  {
+    "id": "S67",
+    "name": "Cybernetic",
+    "industry": "SaaS",
+    "palette_summary": "Black, cyan, electric blue, HUD green.",
+    "prompt_file": "prompts/S67.md",
+    "raw_length": 2245
+  },
+  {
+    "id": "S68",
+    "name": "Steampunk",
+    "industry": "SaaS",
+    "palette_summary": "Brass, copper, dark wood, rich velvet red.",
+    "prompt_file": "prompts/S68.md",
+    "raw_length": 2127
+  },
+  {
+    "id": "S69",
+    "name": "Alien",
+    "industry": "SaaS",
+    "palette_summary": "Deep purple, bioluminescent blue/pink.",
+    "prompt_file": "prompts/S69.md",
+    "raw_length": 2104
+  },
+  {
+    "id": "S70",
+    "name": "Fantasy",
+    "industry": "SaaS",
+    "palette_summary": "Parchment beige, ink black, magical gold/purple.",
+    "prompt_file": "prompts/S70.md",
+    "raw_length": 2112
+  },
+  {
+    "id": "S71",
+    "name": "Wasteland",
+    "industry": "SaaS",
+    "palette_summary": "Rust orange, olive green, dirt brown, slate grey.",
+    "prompt_file": "prompts/S71.md",
+    "raw_length": 2097
+  },
+  {
+    "id": "S72",
+    "name": "Starship",
+    "industry": "SaaS",
+    "palette_summary": "Stark white, black panels, glowing blue/orange indicators.",
+    "prompt_file": "prompts/S72.md",
+    "raw_length": 2108
+  },
+  {
+    "id": "S73",
+    "name": "Impressionist",
+    "industry": "SaaS",
+    "palette_summary": "Pastel dabs, vibrant light, mixing colors.",
+    "prompt_file": "prompts/S73.md",
+    "raw_length": 2071
+  },
+  {
+    "id": "S74",
+    "name": "Cubist",
+    "industry": "SaaS",
+    "palette_summary": "Muted earth tones, browns, greys, ochre.",
+    "prompt_file": "prompts/S74.md",
+    "raw_length": 2060
+  },
+  {
+    "id": "S75",
+    "name": "Surrealist",
+    "industry": "SaaS",
+    "palette_summary": "Dreamlike gradients, odd juxtapositions.",
+    "prompt_file": "prompts/S75.md",
+    "raw_length": 2081
+  },
+  {
+    "id": "S76",
+    "name": "Renaissance",
+    "industry": "SaaS",
+    "palette_summary": "Sepia ink, parchment, faded red chalk.",
+    "prompt_file": "prompts/S76.md",
+    "raw_length": 2040
+  },
+  {
+    "id": "S77",
+    "name": "Ukiyo-e",
+    "industry": "SaaS",
+    "palette_summary": "Indigo, prussian blue, salmon pink, washi white.",
+    "prompt_file": "prompts/S77.md",
+    "raw_length": 1977
+  },
+  {
+    "id": "S78",
+    "name": "Gothic",
+    "industry": "SaaS",
+    "palette_summary": "Dark stone greys, deep reds, black.",
+    "prompt_file": "prompts/S78.md",
+    "raw_length": 2018
+  },
+  {
+    "id": "S79",
+    "name": "Corporate Clean",
+    "industry": "SaaS",
+    "palette_summary": "Safe reliable blue tones, white background, high contrast text.",
+    "prompt_file": "prompts/S79.md",
+    "raw_length": 2136
+  },
+  {
+    "id": "S80",
+    "name": "Startup Vibrant",
+    "industry": "SaaS",
+    "palette_summary": "Blurple, cyan, gradients, high energy.",
+    "prompt_file": "prompts/S80.md",
+    "raw_length": 2172
+  },
+  {
+    "id": "S81",
+    "name": "Enterprise Blue",
+    "industry": "SaaS",
+    "palette_summary": "Navy blue, grey, information dense.",
+    "prompt_file": "prompts/S81.md",
+    "raw_length": 2060
+  },
+  {
+    "id": "S82",
+    "name": "Fintech Trust",
+    "industry": "SaaS",
+    "palette_summary": "Deep purple, growth green, navy.",
+    "prompt_file": "prompts/S82.md",
+    "raw_length": 2098
+  },
+  {
+    "id": "S83",
+    "name": "Health Medical",
+    "industry": "SaaS",
+    "palette_summary": "Teal, white, soft grey, sterile.",
+    "prompt_file": "prompts/S83.md",
+    "raw_length": 2031
+  },
+  {
+    "id": "S84",
+    "name": "Eco Green",
+    "industry": "SaaS",
+    "palette_summary": "Forest green, earth brown, leaf light green.",
+    "prompt_file": "prompts/S84.md",
+    "raw_length": 2158
+  },
+  {
+    "id": "S85",
+    "name": "Kids Playful",
+    "industry": "SaaS",
+    "palette_summary": "Primary colors (Red, Yellow, Blue), bright, high saturation.",
+    "prompt_file": "prompts/S85.md",
+    "raw_length": 2182
+  },
+  {
+    "id": "S86",
+    "name": "Gamer RGB",
+    "industry": "SaaS",
+    "palette_summary": "Black background, neon RGB (Red, Green, Blue) accents.",
+    "prompt_file": "prompts/S86.md",
+    "raw_length": 2426
+  },
+  {
+    "id": "S87",
+    "name": "Luxury Gold",
+    "industry": "SaaS",
+    "palette_summary": "Black, Gold, Rich dark textures.",
+    "prompt_file": "prompts/S87.md",
+    "raw_length": 2126
+  },
+  {
+    "id": "S88",
+    "name": "Luxury Silver",
+    "industry": "SaaS",
+    "palette_summary": "White, Silver, Platinum, Cool Greys.",
+    "prompt_file": "prompts/S88.md",
+    "raw_length": 2117
+  },
+  {
+    "id": "S89",
+    "name": "Minimalist Serif",
+    "industry": "SaaS",
+    "palette_summary": "Beige, Cream, Soft Brown, Charcoal.",
+    "prompt_file": "prompts/S89.md",
+    "raw_length": 2058
+  },
+  {
+    "id": "S90",
+    "name": "Brutalist Color",
+    "industry": "SaaS",
+    "palette_summary": "Clashing colors (Pink/Green, Blue/Orange), high saturation.",
+    "prompt_file": "prompts/S90.md",
+    "raw_length": 2158
+  },
+  {
+    "id": "S91",
+    "name": "E-ink Paper",
+    "industry": "SaaS",
+    "palette_summary": "Strict grayscale, high contrast black/white.",
+    "prompt_file": "prompts/S91.md",
+    "raw_length": 2029
+  },
+  {
+    "id": "S92",
+    "name": "OLED Black",
+    "industry": "SaaS",
+    "palette_summary": "Pure #000000 background, vibrant neon accents.",
+    "prompt_file": "prompts/S92.md",
+    "raw_length": 2092
+  },
+  {
+    "id": "S93",
+    "name": "Terminal Retro",
+    "industry": "SaaS",
+    "palette_summary": "Black background, Amber or Green text.",
+    "prompt_file": "prompts/S93.md",
+    "raw_length": 2051
+  },
+  {
+    "id": "S94",
+    "name": "Code Editor",
+    "industry": "SaaS",
+    "palette_summary": "Dark blue-grey (Dracula/Nord), pastel syntax colors.",
+    "prompt_file": "prompts/S94.md",
+    "raw_length": 2204
+  },
+  {
+    "id": "S95",
+    "name": "Data Dashboard",
+    "industry": "SaaS",
+    "palette_summary": "Low contrast greys, specific data colors.",
+    "prompt_file": "prompts/S95.md",
+    "raw_length": 2139
+  },
+  {
+    "id": "S96",
+    "name": "SciFi HUD",
+    "industry": "SaaS",
+    "palette_summary": "Transparent, cyan/blue, white.",
+    "prompt_file": "prompts/S96.md",
+    "raw_length": 2259
+  },
+  {
+    "id": "S97",
+    "name": "Frosted Glass",
+    "industry": "SaaS",
+    "palette_summary": "Pastel gradients background, white semi-transparent surfaces.",
+    "prompt_file": "prompts/S97.md",
+    "raw_length": 2345
+  },
+  {
+    "id": "S98",
+    "name": "Acrylic Fluid",
+    "industry": "SaaS",
+    "palette_summary": "Dark/Light adaptive, noise texture overlay.",
+    "prompt_file": "prompts/S98.md",
+    "raw_length": 2330
+  },
+  {
+    "id": "S99",
+    "name": "Material You",
+    "industry": "SaaS",
+    "palette_summary": "Dynamic color extraction from wallpaper.",
+    "prompt_file": "prompts/S99.md",
+    "raw_length": 2263
+  },
+  {
+    "id": "S100",
+    "name": "The Ultimate",
+    "industry": "SaaS",
+    "palette_summary": "Black background with holographic pink/purple gradients (#FF0080 to #7928CA). Gl",
+    "prompt_file": "prompts/S100.md",
+    "raw_length": 3134
+  }
+]
